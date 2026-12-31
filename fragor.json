@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29",
+ "uppdaterad": "2026-12-31",
  "teman": [
   {
    "id": "mastare",
@@ -441,11 +441,11 @@
      ],
      "mer": [
       "managers-11",
+      "arenor-3",
       "pionjar-9",
+      "arenor-7",
       "malfest-2",
-      "klubbar-8",
-      "mastare-11",
-      "malfest-5"
+      "klubbar-8"
      ]
     },
     {
@@ -541,11 +541,11 @@
      ],
      "mer": [
       "klubbar-8",
-      "pionjar-9",
-      "mastare-9",
+      "arenor-5",
+      "arenor-7",
+      "arenor-11",
       "pionjar-8",
-      "managers-4",
-      "pl-3"
+      "managers-4"
      ]
     },
     {
@@ -797,8 +797,8 @@
       "skyttar-9",
       "andra-6",
       "skyttar-13",
-      "managers-6",
-      "regler-1"
+      "arenor-10",
+      "managers-6"
      ]
     },
     {
@@ -993,12 +993,12 @@
       }
      ],
      "mer": [
+      "arenor-2",
       "mastare-1",
       "andra-9",
       "andra-11",
       "pionjar-3",
-      "pionjar-11",
-      "klubbar-12"
+      "pionjar-11"
      ]
     },
     {
@@ -1046,8 +1046,8 @@
       "regler-3",
       "uppner-8",
       "rekord-2",
-      "spelare-8",
-      "malfest-9"
+      "andra-11",
+      "spelare-8"
      ]
     },
     {
@@ -1097,7 +1097,7 @@
       "andra-8",
       "spelare-3",
       "rekord-4",
-      "pionjar-3"
+      "andra-11"
      ]
     },
     {
@@ -1195,8 +1195,8 @@
       "uppner-7",
       "svenskar-8",
       "malfest-3",
-      "malfest-4",
-      "malfest-9"
+      "malfest-9",
+      "malfest-4"
      ]
     },
     {
@@ -1396,7 +1396,7 @@
       "skyttar-10",
       "skyttar-12",
       "pl-4",
-      "skyttar-6"
+      "arenor-12"
      ]
     },
     {
@@ -1445,7 +1445,7 @@
       "managers-1",
       "rekord-11",
       "pl-10",
-      "managers-8"
+      "arenor-12"
      ]
     },
     {
@@ -1494,7 +1494,7 @@
       "rekord-11",
       "rekord-3",
       "skyttar-9",
-      "klubbar-11"
+      "mastare-1"
      ]
     },
     {
@@ -1637,10 +1637,10 @@
      "mer": [
       "regler-10",
       "mastare-12",
+      "malfest-2",
+      "mastare-3",
       "andra-9",
-      "klubbar-13",
-      "uppner-5",
-      "svenskar-13"
+      "klubbar-13"
      ]
     },
     {
@@ -1688,8 +1688,8 @@
       "pl-10",
       "regler-13",
       "mastare-8",
-      "andra-7",
-      "klubbar-3"
+      "uppner-11",
+      "regler-1"
      ]
     },
     {
@@ -1734,10 +1734,10 @@
      "mer": [
       "rekord-11",
       "rekord-8",
+      "arenor-10",
       "managers-6",
       "regler-3",
-      "malfest-3",
-      "uppner-8"
+      "malfest-3"
      ]
     },
     {
@@ -1783,11 +1783,11 @@
      ],
      "mer": [
       "skyttar-13",
+      "andra-11",
       "pionjar-7",
       "pionjar-8",
       "managers-13",
-      "spelare-5",
-      "pl-7"
+      "spelare-5"
      ]
     },
     {
@@ -1883,9 +1883,9 @@
       "malfest-11",
       "klubbar-12",
       "pl-9",
+      "arenor-4",
       "uppner-5",
-      "uppner-9",
-      "svenskar-6"
+      "uppner-9"
      ]
     },
     {
@@ -1931,8 +1931,8 @@
      "mer": [
       "skyttar-7",
       "pl-5",
-      "pionjar-2",
       "pionjar-8",
+      "pionjar-2",
       "skyttar-6",
       "pl-8"
      ]
@@ -1990,8 +1990,8 @@
       "svenskar-1",
       "skyttar-12",
       "pl-6",
-      "andra-7",
-      "skyttar-8"
+      "arenor-12",
+      "andra-7"
      ]
     },
     {
@@ -2090,8 +2090,8 @@
       "malfest-5",
       "pionjar-7",
       "rekord-12",
-      "malfest-13",
-      "spelare-10"
+      "skyttar-11",
+      "malfest-13"
      ]
     },
     {
@@ -2137,11 +2137,11 @@
      ],
      "mer": [
       "spelare-4",
+      "arenor-7",
       "rekord-10",
       "andra-7",
       "skyttar-6",
-      "skyttar-2",
-      "skyttar-7"
+      "skyttar-2"
      ]
     },
     {
@@ -2238,8 +2238,8 @@
       "malfest-13",
       "pl-8",
       "managers-10",
-      "malfest-2",
-      "malfest-6"
+      "andra-7",
+      "malfest-2"
      ]
     },
     {
@@ -2428,11 +2428,11 @@
      ],
      "mer": [
       "pl-4",
+      "arenor-12",
       "malfest-12",
       "malfest-2",
       "malfest-11",
-      "skyttar-12",
-      "skyttar-1"
+      "spelare-1"
      ]
     },
     {
@@ -2526,9 +2526,9 @@
       "skyttar-1",
       "pl-11",
       "managers-5",
-      "malfest-12",
-      "malfest-11",
-      "malfest-2"
+      "malfest-2",
+      "arenor-12",
+      "andra-7"
      ]
     },
     {
@@ -2571,12 +2571,12 @@
       }
      ],
      "mer": [
+      "arenor-10",
+      "managers-6",
       "regler-1",
       "managers-13",
       "rekord-3",
-      "managers-6",
-      "spelare-13",
-      "malfest-10"
+      "spelare-13"
      ]
     }
    ]
@@ -2631,9 +2631,9 @@
       "spelare-4",
       "andra-3",
       "pionjar-4",
+      "arenor-1",
       "managers-9",
-      "svenskar-2",
-      "svenskar-10"
+      "svenskar-2"
      ]
     },
     {
@@ -2775,10 +2775,10 @@
      "mer": [
       "spelare-1",
       "skyttar-4",
+      "arenor-7",
+      "arenor-1",
       "managers-9",
-      "svenskar-2",
-      "svenskar-10",
-      "skyttar-10"
+      "svenskar-2"
      ]
     },
     {
@@ -2824,10 +2824,10 @@
      "mer": [
       "uppner-8",
       "svenskar-9",
-      "pl-7",
-      "managers-10",
       "regler-7",
-      "regler-8"
+      "pl-7",
+      "arenor-13",
+      "managers-10"
      ]
     },
     {
@@ -3018,9 +3018,9 @@
       }
      ],
      "mer": [
-      "regler-7",
       "pionjar-1",
       "pionjar-5",
+      "managers-13",
       "svenskar-12",
       "regler-2",
       "pionjar-13"
@@ -3168,10 +3168,10 @@
      "mer": [
       "andra-2",
       "pl-13",
+      "arenor-9",
       "uppner-6",
       "uppner-1",
-      "svenskar-3",
-      "klubbar-3"
+      "svenskar-3"
      ]
     },
     {
@@ -3423,9 +3423,9 @@
       "skyttar-10",
       "skyttar-1",
       "skyttar-8",
-      "skyttar-12",
-      "malfest-12",
-      "malfest-11"
+      "malfest-2",
+      "arenor-12",
+      "skyttar-12"
      ]
     },
     {
@@ -3568,11 +3568,11 @@
      ],
      "mer": [
       "klubbar-6",
-      "spelare-5",
-      "managers-10",
+      "arenor-11",
       "uppner-2",
       "uppner-3",
-      "uppner-9"
+      "uppner-9",
+      "uppner-10"
      ]
     },
     {
@@ -3615,12 +3615,12 @@
       }
      ],
      "mer": [
+      "arenor-1",
+      "arenor-3",
       "klubbar-9",
-      "skyttar-6",
-      "managers-10",
-      "malfest-5",
-      "malfest-2",
-      "mastare-9"
+      "arenor-4",
+      "arenor-8",
+      "managers-10"
      ]
     },
     {
@@ -3665,12 +3665,12 @@
       }
      ],
      "mer": [
-      "uppner-9",
       "uppner-11",
+      "uppner-9",
       "andra-10",
       "uppner-13",
       "uppner-1",
-      "uppner-5"
+      "arenor-4"
      ]
     },
     {
@@ -3717,10 +3717,10 @@
      "mer": [
       "managers-8",
       "malfest-8",
-      "malfest-3",
+      "arenor-12",
       "regler-13",
-      "svenskar-4",
-      "andra-4"
+      "malfest-3",
+      "svenskar-4"
      ]
     },
     {
@@ -3864,9 +3864,9 @@
       "andra-13",
       "regler-8",
       "spelare-12",
+      "uppner-6",
       "andra-6",
-      "uppner-1",
-      "uppner-6"
+      "arenor-9"
      ]
     }
    ]
@@ -3970,8 +3970,8 @@
       "uppner-1",
       "svenskar-3",
       "mastare-2",
-      "pl-13",
-      "uppner-6"
+      "uppner-6",
+      "pl-13"
      ]
     },
     {
@@ -4014,10 +4014,10 @@
       }
      ],
      "mer": [
-      "uppner-2",
+      "pl-7",
       "uppner-10",
       "pl-9",
-      "pl-7",
+      "uppner-2",
       "uppner-3",
       "uppner-9"
      ]
@@ -4118,7 +4118,7 @@
       "malfest-11",
       "andra-1",
       "andra-4",
-      "andra-10"
+      "andra-7"
      ]
     },
     {
@@ -4168,9 +4168,9 @@
       "rekord-13",
       "pl-13",
       "pl-12",
+      "rekord-3",
       "klubbar-5",
-      "regler-8",
-      "rekord-3"
+      "regler-8"
      ]
     },
     {
@@ -4215,11 +4215,11 @@
      ],
      "mer": [
       "klubbar-3",
+      "arenor-13",
       "regler-5",
       "malfest-8",
       "regler-12",
-      "skyttar-13",
-      "skyttar-4"
+      "skyttar-13"
      ]
     },
     {
@@ -4265,9 +4265,9 @@
      ],
      "mer": [
       "spelare-8",
+      "managers-10",
       "spelare-3",
       "uppner-2",
-      "managers-10",
       "rekord-9",
       "spelare-9"
      ]
@@ -4313,12 +4313,12 @@
       }
      ],
      "mer": [
+      "arenor-2",
       "klubbar-13",
       "malfest-7",
+      "arenor-6",
       "managers-12",
-      "rekord-7",
-      "pionjar-3",
-      "pionjar-11"
+      "rekord-7"
      ]
     },
     {
@@ -4412,9 +4412,9 @@
      ],
      "mer": [
       "pionjar-10",
+      "pionjar-2",
       "svenskar-5",
       "rekord-2",
-      "pionjar-2",
       "rekord-8",
       "pionjar-8"
      ]
@@ -4465,8 +4465,8 @@
       "pionjar-10",
       "uppner-4",
       "andra-1",
-      "svenskar-11",
-      "malfest-11"
+      "arenor-8",
+      "managers-12"
      ]
     },
     {
@@ -4664,12 +4664,12 @@
       }
      ],
      "mer": [
+      "arenor-2",
+      "arenor-6",
       "klubbar-1",
       "klubbar-2",
       "klubbar-12",
-      "klubbar-10",
-      "klubbar-3",
-      "klubbar-9"
+      "spelare-10"
      ]
     },
     {
@@ -4717,8 +4717,8 @@
       "klubbar-6",
       "klubbar-8",
       "klubbar-5",
-      "svenskar-2",
-      "svenskar-10"
+      "managers-9",
+      "svenskar-2"
      ]
     },
     {
@@ -4860,12 +4860,12 @@
       }
      ],
      "mer": [
+      "arenor-4",
       "uppner-5",
       "svenskar-6",
-      "uppner-9",
       "skyttar-11",
-      "skyttar-2",
-      "managers-13"
+      "uppner-9",
+      "skyttar-2"
      ]
     },
     {
@@ -4910,8 +4910,8 @@
      ],
      "mer": [
       "managers-13",
-      "malfest-13",
       "mastare-11",
+      "malfest-13",
       "svenskar-12",
       "regler-2",
       "spelare-13"
@@ -4960,10 +4960,10 @@
      "mer": [
       "klubbar-8",
       "mastare-9",
-      "mastare-11",
-      "svenskar-13",
-      "mastare-2",
-      "spelare-7"
+      "arenor-7",
+      "arenor-5",
+      "arenor-11",
+      "mastare-11"
      ]
     },
     {
@@ -5010,9 +5010,9 @@
       "uppner-4",
       "andra-12",
       "andra-11",
+      "uppner-6",
       "uppner-13",
-      "uppner-5",
-      "uppner-6"
+      "uppner-5"
      ]
     },
     {
@@ -5056,12 +5056,12 @@
       }
      ],
      "mer": [
-      "uppner-13",
       "managers-12",
+      "uppner-13",
       "pl-3",
       "malfest-4",
       "mastare-1",
-      "svenskar-11"
+      "arenor-8"
      ]
     },
     {
@@ -5154,19 +5154,19 @@
      ],
      "mer": [
       "spelare-13",
+      "spelare-5",
       "pl-2",
       "rekord-12",
       "skyttar-13",
-      "malfest-10",
-      "spelare-11"
+      "malfest-10"
      ]
     }
    ]
   },
   {
    "id": "klubbar",
-   "namn": "Klubbar och arenor",
-   "text": "Smeknamn, gamla namn och hemmaplaner",
+   "namn": "Klubbarna",
+   "text": "Smeknamn, namnbyten och rötter",
    "fragor": [
     {
      "id": "klubbar-1",
@@ -5211,9 +5211,9 @@
      "mer": [
       "klubbar-2",
       "pionjar-3",
+      "arenor-6",
       "pionjar-12",
       "andra-10",
-      "klubbar-10",
       "spelare-10"
      ]
     },
@@ -5258,12 +5258,12 @@
       }
      ],
      "mer": [
+      "pionjar-12",
       "klubbar-1",
       "pionjar-3",
-      "pionjar-12",
+      "arenor-6",
       "andra-10",
-      "klubbar-10",
-      "spelare-10"
+      "arenor-7"
      ]
     },
     {
@@ -5307,12 +5307,12 @@
       }
      ],
      "mer": [
-      "regler-5",
+      "arenor-13",
+      "arenor-8",
       "andra-7",
-      "regler-12",
-      "klubbar-10",
+      "regler-5",
       "malfest-8",
-      "pionjar-3"
+      "regler-12"
      ]
     },
     {
@@ -5405,8 +5405,8 @@
       "andra-1",
       "pionjar-4",
       "spelare-13",
-      "pionjar-13",
-      "pl-2"
+      "rekord-12",
+      "pionjar-13"
      ]
     },
     {
@@ -5449,12 +5449,12 @@
       }
      ],
      "mer": [
+      "arenor-11",
       "pl-7",
       "svenskar-9",
       "andra-1",
       "pionjar-4",
-      "regler-4",
-      "andra-4"
+      "regler-4"
      ]
     },
     {
@@ -5500,10 +5500,10 @@
      "mer": [
       "svenskar-4",
       "regler-6",
+      "arenor-13",
       "pionjar-6",
       "pionjar-5",
-      "pionjar-2",
-      "pionjar-1"
+      "pionjar-2"
      ]
     },
     {
@@ -5549,10 +5549,10 @@
      "mer": [
       "pionjar-9",
       "pl-1",
+      "andra-1",
+      "arenor-5",
       "mastare-11",
-      "mastare-9",
-      "pionjar-4",
-      "andra-1"
+      "pionjar-4"
      ]
     },
     {
@@ -5596,12 +5596,12 @@
       }
      ],
      "mer": [
+      "arenor-1",
+      "arenor-4",
+      "arenor-8",
       "pl-8",
       "malfest-1",
-      "pionjar-3",
-      "klubbar-10",
-      "regler-4",
-      "klubbar-3"
+      "arenor-10"
      ]
     },
     {
@@ -5644,12 +5644,12 @@
       }
      ],
      "mer": [
+      "arenor-5",
       "uppner-6",
-      "pionjar-3",
-      "klubbar-9",
-      "klubbar-3",
-      "klubbar-2",
-      "klubbar-1"
+      "arenor-9",
+      "arenor-1",
+      "arenor-3",
+      "arenor-4"
      ]
     },
     {
@@ -5693,9 +5693,10 @@
       }
      ],
      "mer": [
-      "rekord-11",
+      "arenor-5",
       "pl-5",
       "pl-1",
+      "rekord-11",
       "mastare-10",
       "malfest-4"
      ]
@@ -5741,11 +5742,11 @@
      ],
      "mer": [
       "pionjar-1",
+      "arenor-6",
       "malfest-12",
       "pionjar-3",
       "svenskar-12",
-      "regler-2",
-      "spelare-10"
+      "regler-2"
      ]
     },
     {
@@ -5790,10 +5791,647 @@
      "mer": [
       "mastare-6",
       "andra-9",
-      "malfest-7",
-      "andra-10",
       "pionjar-12",
-      "klubbar-2"
+      "andra-10",
+      "arenor-2",
+      "malfest-7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arenor",
+   "namn": "Arenorna",
+   "text": "Läktare, rekord och gamla hemmaplaner",
+   "fragor": [
+    {
+     "id": "arenor-1",
+     "niva": 1,
+     "fraga": "Vilken är den största klubbarenan i England?",
+     "svar": [
+      "Old Trafford",
+      "Anfield",
+      "Tottenham Hotspur Stadium"
+     ],
+     "fakta": "Den tar drygt 74 000 åskådare. Bland fotbollsarenorna är bara Wembley större.",
+     "fordjupning": [
+      {
+       "fraga": "Old Trafford satte publikrekord 1939, när 76 962 såg en semifinal i FA-cupen. Vilka möttes?",
+       "svar": [
+        "Wolverhampton och Grimsby",
+        "Arsenal och Sunderland",
+        "Manchester United och Liverpool"
+       ],
+       "fakta": "På den tiden fanns det ståplatser. Med bara sittplatser är rekordet 76 098, från 2007."
+      },
+      {
+       "fraga": "En annan känd arena 800 meter bort heter också Old Trafford. Vad spelas där?",
+       "svar": [
+        "Cricket",
+        "Rugby",
+        "Tennis"
+       ],
+       "fakta": "Den är äldst av de två och öppnade redan 1857."
+      },
+      {
+       "fraga": "Hur många åskådare ska Manchester Uniteds nya arena ta, enligt planerna från 2025?",
+       "svar": [
+        "100 000",
+        "80 000",
+        "120 000"
+       ],
+       "ordna": true,
+       "fakta": "Norman Fosters arkitektbyrå har ritat förslaget."
+      }
+     ],
+     "mer": [
+      "pl-8",
+      "klubbar-9",
+      "arenor-3",
+      "arenor-4",
+      "arenor-8",
+      "managers-9"
+     ]
+    },
+    {
+     "id": "arenor-2",
+     "niva": 1,
+     "fraga": "Vad är läktaren The Kop på Anfield uppkallad efter?",
+     "svar": [
+      "En kulle i Sydafrika",
+      "En gata i Liverpool",
+      "En skotsk arkitekt"
+     ],
+     "fakta": "På kullen Spion Kop stupade över 300 soldater i boerkriget 1900, många av dem från Liverpool.",
+     "fordjupning": [
+      {
+       "fraga": "Hur många kunde stå på The Kop som mest?",
+       "svar": [
+        "30 000",
+        "40 000",
+        "50 000"
+       ],
+       "ordna": true,
+       "fakta": "Sedan 1994 finns det bara sittplatser, drygt 12 000."
+      },
+      {
+       "fraga": "Vem lät sätta upp skylten ”This Is Anfield” i spelargången?",
+       "svar": [
+        "Bill Shankly",
+        "Bob Paisley",
+        "Kenny Dalglish"
+       ],
+       "fakta": "Den skulle skrämma motståndarna och ge de egna spelarna tur."
+      },
+      {
+       "fraga": "Vilken regel hade Jürgen Klopp om skylten ”This Is Anfield”?",
+       "svar": [
+        "Ingen fick röra den förrän laget vunnit en titel",
+        "Alla skulle röra den på vägen ut till en match",
+        "Bara lagkaptenen fick röra den före en match"
+       ],
+       "fakta": "Förbudet hävdes efter segern i Champions League 2019."
+      }
+     ],
+     "mer": [
+      "rekord-7",
+      "pionjar-3",
+      "andra-9",
+      "klubbar-13",
+      "malfest-7",
+      "arenor-6"
+     ]
+    },
+    {
+     "id": "arenor-3",
+     "niva": 1,
+     "fraga": "Vad finns under gräsmattan på Tottenhams arena?",
+     "svar": [
+      "En konstgräsplan",
+      "En ishall",
+      "En löparbana"
+     ],
+     "fakta": "Gräset rullas undan när det ska spelas amerikansk fotboll eller hållas konsert.",
+     "fordjupning": [
+      {
+       "fraga": "På Tottenhams arena står en kopia av den gamla klubbtuppen, med bucklor och allt. Vem hade gjort bucklorna?",
+       "svar": [
+        "Paul Gascoigne",
+        "Jimmy Greaves",
+        "Gary Lineker"
+       ],
+       "fakta": "Han sköt på tuppen med luftgevär."
+      },
+      {
+       "fraga": "Vem gjorde det första ligamålet på Tottenhams nya arena, i april 2019?",
+       "svar": [
+        "Son Heung-min",
+        "Harry Kane",
+        "Christian Eriksen"
+       ],
+       "fakta": "Tottenham slog Crystal Palace med 2–0."
+      },
+      {
+       "fraga": "Hur lång är baren i den södra läktaren på Tottenhams arena?",
+       "svar": [
+        "65 meter",
+        "25 meter",
+        "45 meter"
+       ],
+       "ordna": true,
+       "fakta": "Den sägs vara längst i Europa. Arenan har också ett eget bryggeri."
+      }
+     ],
+     "mer": [
+      "pl-8",
+      "mastare-9",
+      "arenor-1",
+      "arenor-11",
+      "arenor-5",
+      "arenor-7"
+     ]
+    },
+    {
+     "id": "arenor-4",
+     "niva": 1,
+     "fraga": "Vad har gett Sunderlands arena namnet Stadium of Light?",
+     "svar": [
+      "Gruvarbetarnas lampor",
+      "Fyren i hamnen",
+      "Benficas arena i Lissabon"
+     ],
+     "fakta": "Den byggdes där en kolgruva hade legat. Vid entrén står ett monument i form av en gruvlampa.",
+     "fordjupning": [
+      {
+       "fraga": "Vilken arena lämnade Sunderland 1997?",
+       "svar": [
+        "Roker Park",
+        "Ayresome Park",
+        "Burnden Park"
+       ],
+       "fakta": "Klubben hade spelat där i 99 år."
+      },
+      {
+       "fraga": "Vilken kvartsfinal i VM 1966 spelades på Sunderlands gamla arena?",
+       "svar": [
+        "Sovjet–Ungern",
+        "Portugal–Nordkorea",
+        "Västtyskland–Uruguay"
+       ],
+       "fakta": "Sovjet vann med 2–1. Samma dag vände Portugal 0–3 till 5–3 mot Nordkorea på Goodison Park."
+      },
+      {
+       "fraga": "Vilken artist har publikrekordet på Stadium of Light?",
+       "svar": [
+        "Ed Sheeran",
+        "Beyoncé",
+        "Bruce Springsteen"
+       ],
+       "fakta": "60 000 kom i juni 2022. Rekordet i fotboll är 48 353, mot Liverpool 2002."
+      }
+     ],
+     "mer": [
+      "klubbar-9",
+      "arenor-8",
+      "arenor-1",
+      "uppner-5",
+      "uppner-9",
+      "svenskar-6"
+     ]
+    },
+    {
+     "id": "arenor-5",
+     "niva": 2,
+     "fraga": "Vad var Brentfords gamla arena Griffin Park känd för?",
+     "svar": [
+      "En pub i varje hörn",
+      "En järnväg under läktaren",
+      "En flod längs långsidan"
+     ],
+     "fakta": "Ingen annan arena i ligan hade det. Brentford spelade där 1904–2020.",
+     "fordjupning": [
+      {
+       "fraga": "Var kommer gripen i namnet Griffin Park från?",
+       "svar": [
+        "Ett bryggeris märke",
+        "Klubbens första märke",
+        "Stadsdelens vapen"
+       ],
+       "fakta": "Bryggeriet Fuller’s ägde marken, som var en fruktträdgård innan arenan byggdes."
+      },
+      {
+       "fraga": "Hur många åskådare tar Brentfords nya arena?",
+       "svar": [
+        "17 000",
+        "27 000",
+        "37 000"
+       ],
+       "ordna": true,
+       "fakta": "Den öppnade 2020, mitt under pandemin."
+      },
+      {
+       "fraga": "Bara en klubb i Premier League 2026/27 har mindre arena än Brentford. Vilken?",
+       "svar": [
+        "Bournemouth",
+        "Hull City",
+        "Fulham"
+       ],
+       "fakta": "Dean Court tar drygt 12 000 åskådare."
+      }
+     ],
+     "mer": [
+      "klubbar-10",
+      "uppner-6",
+      "arenor-11",
+      "arenor-3",
+      "klubbar-11",
+      "rekord-11"
+     ]
+    },
+    {
+     "id": "arenor-6",
+     "niva": 2,
+     "fraga": "Varför undvek Everton tidiga söndagsmatcher på Goodison Park?",
+     "svar": [
+      "Kyrkan intill hade gudstjänst",
+      "Gatan var full av marknadsstånd",
+      "Liverpool hade förtur på söndagar"
+     ],
+     "fakta": "St Luke’s ligger inklämd i ett hörn av arenan. Förr klättrade folk upp på kyrkan för att se matcherna.",
+     "fordjupning": [
+      {
+       "fraga": "Vem gjorde både herrlagets sista ligamål på Goodison Park och det första på den nya arenan 2025?",
+       "svar": [
+        "Iliman Ndiaye",
+        "Beto",
+        "Dominic Calvert-Lewin"
+       ],
+       "fakta": "Everton vann båda matcherna med 2–0, mot Southampton i maj och Brighton i augusti."
+      },
+      {
+       "fraga": "Vilka tog över Goodison Park när herrlaget flyttade?",
+       "svar": [
+        "Evertons damlag",
+        "Evertons juniorer",
+        "Ett rugbylag"
+       ],
+       "fakta": "De övre läktarna är stängda, så arenan tar färre åskådare än förr."
+      },
+      {
+       "fraga": "Vad lade Everton in under planen 1958, som första klubb i England?",
+       "svar": [
+        "Värmekablar",
+        "Dräneringsrör",
+        "En gummimatta"
+       ],
+       "fakta": "Smältvattnet blev för mycket för dräneringen, så planen fick läggas om två år senare."
+      }
+     ],
+     "mer": [
+      "pionjar-3",
+      "klubbar-12",
+      "klubbar-2",
+      "klubbar-1",
+      "arenor-2",
+      "spelare-10"
+     ]
+    },
+    {
+     "id": "arenor-7",
+     "niva": 2,
+     "fraga": "Vad satte Arsenal upp bakom ena målet när läktaren North Bank byggdes om 1992?",
+     "svar": [
+      "En jättemålning av en publik",
+      "Ett nät högt som ett hus",
+      "En vägg av höbalar"
+     ],
+     "fakta": "Spelarna skulle slippa skjuta mot en byggarbetsplats. På målningen saknades först svarta supportrar, men det rättades snabbt.",
+     "fordjupning": [
+      {
+       "fraga": "Vem gjorde hattrick i den sista matchen på Highbury 2006?",
+       "svar": [
+        "Thierry Henry",
+        "Dennis Bergkamp",
+        "Robert Pirès"
+       ],
+       "fakta": "Arsenal slog Wigan med 4–2."
+      },
+      {
+       "fraga": "Vilken svensk gjorde det första tävlingsmålet på Arsenals nya arena?",
+       "svar": [
+        "Olof Mellberg",
+        "Fredrik Ljungberg",
+        "Henrik Larsson"
+       ],
+       "fakta": "Han spelade för gästande Aston Villa i augusti 2006. Arsenal kvitterade till 1–1."
+      },
+      {
+       "fraga": "Vad kallas Arsenals arena i Champions League?",
+       "svar": [
+        "Arsenal Stadium",
+        "Emirates Stadium",
+        "Ashburton Grove"
+       ],
+       "fakta": "Uefa har egna sponsorer och använder inte arenanamn som någon annan har köpt."
+      }
+     ],
+     "mer": [
+      "svenskar-13",
+      "pionjar-9",
+      "svenskar-7",
+      "mastare-9",
+      "svenskar-3",
+      "svenskar-5"
+     ]
+    },
+    {
+     "id": "arenor-8",
+     "niva": 2,
+     "fraga": "Vad lät Chelseas ordförande Ken Bates bygga runt planen på Stamford Bridge 1985?",
+     "svar": [
+      "Ett elstängsel",
+      "En vallgrav",
+      "En glasvägg"
+     ],
+     "fakta": "Det skulle stoppa planstormningar. Myndigheterna sa nej, så strömmen slogs aldrig på.",
+     "fordjupning": [
+      {
+       "fraga": "Vilka gästade Stamford Bridge 1945, inför uppskattningsvis 100 000 åskådare?",
+       "svar": [
+        "Dynamo Moskva",
+        "Real Madrid",
+        "Rapid Wien"
+       ],
+       "fakta": "Matchen slutade 3–3. Arenans officiella rekord är 82 905, mot Arsenal 1935."
+      },
+      {
+       "fraga": "Vem äger planen på Stamford Bridge?",
+       "svar": [
+        "En förening av supportrar",
+        "Londons stad",
+        "Stadsdelen Fulham"
+       ],
+       "fakta": "Chelsea Pitch Owners bildades för att inga byggföretag skulle kunna köpa arenan."
+      },
+      {
+       "fraga": "Vilka finaler spelades på Stamford Bridge 1920–1922?",
+       "svar": [
+        "FA-cupens",
+        "Ligacupens",
+        "Rugbycupens"
+       ],
+       "fakta": "Året därpå flyttade finalen till nybyggda Wembley."
+      }
+     ],
+     "mer": [
+      "regler-9",
+      "klubbar-9",
+      "klubbar-3",
+      "arenor-4",
+      "arenor-1",
+      "pl-8"
+     ]
+    },
+    {
+     "id": "arenor-9",
+     "niva": 2,
+     "fraga": "Vilket krav infördes på arenorna i högsta divisionen efter katastrofen på Hillsborough 1989?",
+     "svar": [
+      "Bara sittplatser",
+      "Högre stängsel",
+      "Tak över alla läktare"
+     ],
+     "fakta": "Det föreslogs i Taylorrapporten och gällde från säsongen 1994/95.",
+     "fordjupning": [
+      {
+       "fraga": "Vilken klubb byggde redan 1981 om till bara sittplatser, som den första i England?",
+       "svar": [
+        "Coventry City",
+        "Ipswich Town",
+        "Aston Villa"
+       ],
+       "fakta": "Det blev impopulärt och publiken minskade. Efter några år fick ena kortsidan ståplats igen."
+      },
+      {
+       "fraga": "Vilken londonklubb flyttade 1993 in i den första helt nya arenan efter Taylorrapporten?",
+       "svar": [
+        "Millwall",
+        "Charlton Athletic",
+        "Leyton Orient"
+       ],
+       "fakta": "Den byggdes 400 meter från den gamla och ärvde namnet The Den."
+      },
+      {
+       "fraga": "Vilket år fick publiken stå igen på Premier League-matcher?",
+       "svar": [
+        "2022",
+        "2012",
+        "2017"
+       ],
+       "ordna": true,
+       "fakta": "Det började som ett försök hos några klubbar, med ett räcke vid varje rad."
+      }
+     ],
+     "mer": [
+      "regler-10",
+      "regler-7",
+      "regler-12",
+      "uppner-1",
+      "uppner-6",
+      "svenskar-3"
+     ]
+    },
+    {
+     "id": "arenor-10",
+     "niva": 2,
+     "fraga": "Vilken klubb spelade i över hundra år på en arena som hette Baseball Ground?",
+     "svar": [
+      "Derby County",
+      "Nottingham Forest",
+      "Leicester City"
+     ],
+     "fakta": "Det gjorde den 1895–1997. Sedan flyttade klubben till Pride Park.",
+     "fordjupning": [
+      {
+       "fraga": "Varför hette arenan Baseball Ground?",
+       "svar": [
+        "Den byggdes för baseboll",
+        "Den låg vid en basebollfabrik",
+        "Den var formad som en diamant"
+       ],
+       "fakta": "Fabrikören Francis Ley byggde den åt sina arbetare."
+      },
+      {
+       "fraga": "Vad fick vaktmästaren göra mitt under en match på Baseball Ground 1977?",
+       "svar": [
+        "Måla dit straffpunkten",
+        "Laga ena målet",
+        "Jaga bort en hund"
+       ],
+       "fakta": "Den hade försvunnit i leran. Manchester Citys målvakt försökte stega upp avståndet och fick gult kort."
+      },
+      {
+       "fraga": "Vad har byggts där Baseball Ground låg?",
+       "svar": [
+        "Bostäder",
+        "Ett köpcentrum",
+        "En skola"
+       ],
+       "fakta": "Där står också en skulptur av tre fotbollsspelare."
+      }
+     ],
+     "mer": [
+      "managers-6",
+      "skyttar-13",
+      "regler-3",
+      "malfest-9",
+      "rekord-3",
+      "rekord-8"
+     ]
+    },
+    {
+     "id": "arenor-11",
+     "niva": 3,
+     "fraga": "Hur kämpade Charltons supportrar 1990 för att få komma hem till arenan The Valley?",
+     "svar": [
+      "De ställde upp i kommunalvalet",
+      "De ockuperade rådhuset",
+      "De köpte marken själva"
+     ],
+     "fakta": "Deras parti, Valley Party, fick nästan 15 000 röster. Två år senare var klubben hemma igen.",
+     "fordjupning": [
+      {
+       "fraga": "Hos vilken klubb spelade Charlton sina hemmamatcher 1985–1991?",
+       "svar": [
+        "Crystal Palace",
+        "Millwall",
+        "Arsenal"
+       ],
+       "fakta": "Fyra av säsongerna spelade de i högsta divisionen, utan en egen arena."
+      },
+      {
+       "fraga": "Hur många såg Charlton möta Aston Villa på The Valley 1938?",
+       "svar": [
+        "75 000",
+        "45 000",
+        "60 000"
+       ],
+       "ordna": true,
+       "fakta": "Det är arenans publikrekord. I dag tar den drygt 27 000."
+      },
+      {
+       "fraga": "Vad var The Valley innan supportrarna grävde ut en plan där?",
+       "svar": [
+        "En sand- och kritgrop",
+        "En kyrkogård",
+        "En kohage"
+       ],
+       "fakta": "Jorden de grävde bort blev till läktare."
+      }
+     ],
+     "mer": [
+      "pl-7",
+      "arenor-5",
+      "arenor-3",
+      "uppner-5",
+      "svenskar-13",
+      "klubbar-6"
+     ]
+    },
+    {
+     "id": "arenor-12",
+     "niva": 3,
+     "fraga": "Vilken klubb har den högst belägna arenan i de fyra högsta divisionerna?",
+     "svar": [
+      "West Bromwich Albion",
+      "Burnley",
+      "Oldham Athletic"
+     ],
+     "fakta": "The Hawthorns ligger 168 meter över havet.",
+     "fordjupning": [
+      {
+       "fraga": "Vad är arenan The Hawthorns uppkallad efter?",
+       "svar": [
+        "Hagtornsbuskar",
+        "En borgmästare",
+        "En herrgård"
+       ],
+       "fakta": "De röjdes bort när arenan byggdes, på fyra månader sommaren 1900."
+      },
+      {
+       "fraga": "Vilken klubb har den lägst belägna arenan, drygt en halvmeter över havet?",
+       "svar": [
+        "Grimsby Town",
+        "Norwich City",
+        "Hull City"
+       ],
+       "fakta": "Blundell Park ligger inte ens i Grimsby, utan i grannorten Cleethorpes."
+      },
+      {
+       "fraga": "Vilken klubb i de fyra högsta divisionerna har den sydligaste arenan?",
+       "svar": [
+        "Plymouth Argyle",
+        "Bournemouth",
+        "Portsmouth"
+       ],
+       "fakta": "Nordligast är Newcastle. Fågelvägen är det över 50 mil mellan arenorna."
+      }
+     ],
+     "mer": [
+      "managers-8",
+      "pl-10",
+      "malfest-3",
+      "malfest-2",
+      "skyttar-12",
+      "skyttar-10"
+     ]
+    },
+    {
+     "id": "arenor-13",
+     "niva": 3,
+     "fraga": "Vilken klubb hade en man som hämtade bollar ur floden i en liten rund båt?",
+     "svar": [
+      "Shrewsbury Town",
+      "Fulham",
+      "Nottingham Forest"
+     ],
+     "fakta": "Han hette Fred Davies, och floden var Severn. Klubben spelade i andradivisionen 1979–1989.",
+     "fordjupning": [
+      {
+       "fraga": "Vad gjorde biskopen av Oxford på Oxford Uniteds nya arena 2001?",
+       "svar": [
+        "Drev ut en förbannelse",
+        "Höll en begravning",
+        "Vigde ett brudpar"
+       ],
+       "fakta": "Laget hade förlorat 13 av de 17 första matcherna där."
+      },
+      {
+       "fraga": "Vad saknas på Oxford Uniteds arena?",
+       "svar": [
+        "Den fjärde läktaren",
+        "Strålkastarna",
+        "Avbytarbåsen"
+       ],
+       "fakta": "Den byggdes med bara tre, så bakom ena målet är det öppet."
+      },
+      {
+       "fraga": "Vilka två klubbar har arenor på varsin sida av floden Trent?",
+       "svar": [
+        "Nottingham Forest och Notts County",
+        "Stoke City och Port Vale",
+        "Derby County och Leicester City"
+       ],
+       "fakta": "Bara några hundra meter skiljer dem åt. Inga andra ligaarenor i England ligger så nära varandra."
+      }
+     ],
+     "mer": [
+      "klubbar-3",
+      "klubbar-7",
+      "regler-5",
+      "andra-7",
+      "malfest-8",
+      "managers-10"
      ]
     }
    ]
@@ -5848,8 +6486,8 @@
       "mastare-1",
       "malfest-3",
       "pionjar-8",
-      "mastare-3",
-      "mastare-10"
+      "mastare-11",
+      "mastare-3"
      ]
     },
     {
@@ -5899,8 +6537,8 @@
       "rekord-1",
       "mastare-3",
       "pionjar-8",
-      "mastare-10",
-      "regler-4"
+      "mastare-11",
+      "mastare-10"
      ]
     },
     {
@@ -5948,8 +6586,8 @@
       "mastare-7",
       "svenskar-11",
       "pionjar-11",
-      "regler-9",
-      "klubbar-3"
+      "skyttar-6",
+      "andra-12"
      ]
     },
     {
@@ -5996,9 +6634,9 @@
       "rekord-9",
       "mastare-1",
       "pionjar-8",
+      "mastare-11",
       "mastare-10",
-      "mastare-3",
-      "rekord-7"
+      "mastare-3"
      ]
     },
     {
@@ -6042,12 +6680,12 @@
       }
      ],
      "mer": [
-      "pl-11",
       "rekord-2",
+      "pl-11",
       "skyttar-12",
-      "svenskar-13",
       "mastare-2",
-      "svenskar-7"
+      "svenskar-13",
+      "spelare-7"
      ]
     },
     {
@@ -6092,9 +6730,9 @@
      ],
      "mer": [
       "regler-3",
+      "arenor-10",
       "rekord-8",
       "uppner-8",
-      "skyttar-13",
       "uppner-3",
       "malfest-9"
      ]
@@ -6144,8 +6782,8 @@
       "pl-2",
       "uppner-3",
       "spelare-2",
-      "managers-6",
-      "mastare-7"
+      "mastare-7",
+      "managers-6"
      ]
     },
     {
@@ -6191,8 +6829,8 @@
      ],
      "mer": [
       "pl-10",
-      "malfest-3",
-      "managers-9"
+      "arenor-12",
+      "malfest-3"
      ]
     },
     {
@@ -6241,7 +6879,7 @@
       "pionjar-11",
       "andra-3",
       "spelare-1",
-      "pl-8"
+      "malfest-1"
      ]
     },
     {
@@ -6287,10 +6925,10 @@
      "mer": [
       "andra-8",
       "spelare-5",
+      "skyttar-6",
       "malfest-10",
-      "regler-3",
-      "regler-8",
-      "pl-8"
+      "malfest-2",
+      "regler-8"
      ]
     },
     {
@@ -6338,7 +6976,7 @@
       "mastare-3",
       "malfest-7",
       "mastare-12",
-      "svenskar-13"
+      "mastare-2"
      ]
     },
     {
@@ -6382,11 +7020,11 @@
      ],
      "mer": [
       "pionjar-11",
-      "rekord-7",
       "svenskar-11",
-      "regler-9",
       "svenskar-1",
-      "svenskar-7"
+      "rekord-7",
+      "regler-9",
+      "andra-12"
      ]
     },
     {
@@ -6433,7 +7071,7 @@
       "pionjar-8",
       "svenskar-12",
       "regler-2",
-      "skyttar-13",
+      "malfest-10",
       "spelare-9",
       "pionjar-7"
      ]
@@ -6492,7 +7130,7 @@
       "uppner-6",
       "mastare-2",
       "pl-9",
-      "spelare-12"
+      "uppner-11"
      ]
     },
     {
@@ -6538,10 +7176,10 @@
      "mer": [
       "andra-8",
       "andra-3",
-      "pl-7",
       "pl-9",
-      "uppner-10",
-      "uppner-3"
+      "pl-7",
+      "uppner-9",
+      "uppner-10"
      ]
     },
     {
@@ -6585,9 +7223,9 @@
       }
      ],
      "mer": [
-      "regler-9",
       "managers-7",
       "regler-8",
+      "regler-9",
       "pl-12",
       "managers-6",
       "spelare-2"
@@ -6638,8 +7276,8 @@
       "pionjar-10",
       "uppner-5",
       "mastare-13",
-      "svenskar-13",
       "andra-12",
+      "svenskar-13",
       "regler-10"
      ]
     },
@@ -6687,9 +7325,9 @@
       "uppner-9",
       "uppner-4",
       "svenskar-13",
-      "regler-10",
       "svenskar-6",
-      "pionjar-7"
+      "regler-10",
+      "arenor-4"
      ]
     },
     {
@@ -6736,10 +7374,10 @@
      "mer": [
       "uppner-1",
       "klubbar-10",
+      "arenor-5",
+      "arenor-9",
       "spelare-12",
-      "svenskar-3",
-      "andra-2",
-      "pl-13"
+      "svenskar-3"
      ]
     },
     {
@@ -6786,8 +7424,8 @@
       "rekord-11",
       "pl-2",
       "andra-3",
-      "pl-9",
-      "pl-7"
+      "pl-7",
+      "uppner-10"
      ]
     },
     {
@@ -6879,11 +7517,11 @@
       }
      ],
      "mer": [
-      "pl-9",
       "uppner-5",
+      "pl-9",
       "svenskar-6",
+      "arenor-4",
       "pionjar-7",
-      "malfest-12",
       "andra-3"
      ]
     },
@@ -6932,7 +7570,7 @@
       "svenskar-6",
       "andra-3",
       "pl-7",
-      "pl-9",
+      "uppner-2",
       "uppner-11"
      ]
     },
@@ -6979,8 +7617,8 @@
      "mer": [
       "pl-9",
       "mastare-8",
-      "regler-1",
       "malfest-8",
+      "regler-1",
       "uppner-1",
       "andra-3"
      ]
@@ -7137,10 +7775,10 @@
      "mer": [
       "regler-4",
       "svenskar-7",
-      "regler-3",
       "skyttar-1",
-      "managers-4",
-      "rekord-7"
+      "regler-3",
+      "managers-12",
+      "managers-4"
      ]
     },
     {
@@ -7186,11 +7824,11 @@
      ],
      "mer": [
       "svenskar-10",
-      "svenskar-1",
-      "svenskar-12",
-      "svenskar-13",
+      "managers-9",
       "spelare-1",
-      "svenskar-5"
+      "malfest-1",
+      "svenskar-12",
+      "arenor-7"
      ]
     },
     {
@@ -7237,9 +7875,9 @@
       "mastare-2",
       "uppner-1",
       "andra-2",
-      "svenskar-13",
+      "arenor-7",
       "svenskar-5",
-      "svenskar-7"
+      "svenskar-13"
      ]
     },
     {
@@ -7288,7 +7926,7 @@
       "klubbar-7",
       "skyttar-11",
       "skyttar-5",
-      "malfest-9"
+      "malfest-10"
      ]
     },
     {
@@ -7332,11 +7970,11 @@
      ],
      "mer": [
       "rekord-2",
+      "arenor-7",
       "svenskar-13",
-      "svenskar-7",
       "pionjar-2",
-      "svenskar-3",
-      "andra-11"
+      "svenskar-7",
+      "svenskar-3"
      ]
     },
     {
@@ -7382,9 +8020,9 @@
       "regler-11",
       "uppner-10",
       "regler-2",
-      "pionjar-7",
       "uppner-9",
-      "uppner-5"
+      "arenor-4",
+      "pionjar-7"
      ]
     },
     {
@@ -7431,7 +8069,7 @@
       "mastare-5",
       "svenskar-1",
       "svenskar-5",
-      "svenskar-13",
+      "arenor-7",
       "svenskar-3"
      ]
     },
@@ -7527,8 +8165,8 @@
       "klubbar-6",
       "spelare-5",
       "spelare-2",
-      "svenskar-2",
-      "svenskar-11"
+      "svenskar-12",
+      "svenskar-2"
      ]
     },
     {
@@ -7574,10 +8212,10 @@
      "mer": [
       "svenskar-9",
       "svenskar-2",
-      "spelare-1",
-      "svenskar-11",
+      "managers-9",
+      "malfest-1",
       "svenskar-12",
-      "svenskar-13"
+      "spelare-4"
      ]
     },
     {
@@ -7621,12 +8259,12 @@
       }
      ],
      "mer": [
-      "managers-3",
-      "regler-9",
       "managers-12",
-      "klubbar-3",
+      "managers-3",
       "andra-12",
-      "spelare-13"
+      "spelare-13",
+      "spelare-12",
+      "skyttar-6"
      ]
     },
     {
@@ -7718,12 +8356,12 @@
       }
      ],
      "mer": [
-      "regler-10",
       "svenskar-5",
+      "arenor-7",
+      "regler-10",
       "svenskar-3",
       "uppner-5",
-      "svenskar-7",
-      "uppner-4"
+      "arenor-11"
      ]
     }
    ]
@@ -7775,12 +8413,12 @@
       }
      ],
      "mer": [
-      "skyttar-13",
       "mastare-8",
       "uppner-11",
+      "pionjar-6",
       "pl-6",
       "regler-5",
-      "managers-6"
+      "skyttar-13"
      ]
     },
     {
@@ -7874,8 +8512,8 @@
      ],
      "mer": [
       "managers-6",
-      "rekord-8",
       "uppner-8",
+      "rekord-8",
       "malfest-9",
       "svenskar-1",
       "regler-4"
@@ -7925,8 +8563,8 @@
       "svenskar-1",
       "regler-3",
       "skyttar-2",
-      "skyttar-8",
       "malfest-1",
+      "skyttar-8",
       "rekord-6"
      ]
     },
@@ -7972,10 +8610,11 @@
       }
      ],
      "mer": [
-      "klubbar-3",
       "andra-7",
-      "malfest-8",
       "regler-1",
+      "arenor-13",
+      "malfest-8",
+      "klubbar-3",
       "regler-12"
      ]
     },
@@ -8069,11 +8708,11 @@
      ],
      "mer": [
       "managers-7",
+      "arenor-9",
       "spelare-11",
-      "regler-10",
       "spelare-13",
       "spelare-9",
-      "regler-12"
+      "regler-10"
      ]
     },
     {
@@ -8120,8 +8759,8 @@
       "uppner-3",
       "andra-6",
       "pl-13",
-      "spelare-10",
-      "managers-10"
+      "managers-10",
+      "malfest-10"
      ]
     },
     {
@@ -8168,12 +8807,12 @@
       }
      ],
      "mer": [
+      "arenor-8",
       "uppner-3",
       "pl-12",
       "regler-8",
       "svenskar-11",
-      "managers-3",
-      "andra-12"
+      "managers-12"
      ]
     },
     {
@@ -8219,10 +8858,10 @@
      ],
      "mer": [
       "malfest-7",
+      "arenor-9",
       "svenskar-13",
       "uppner-5",
-      "regler-12",
-      "regler-7",
+      "arenor-11",
       "uppner-4"
      ]
     },
@@ -8317,10 +8956,10 @@
      "mer": [
       "malfest-8",
       "spelare-10",
-      "klubbar-3",
-      "regler-10",
-      "regler-7",
-      "andra-7"
+      "arenor-9",
+      "andra-7",
+      "arenor-13",
+      "klubbar-3"
      ]
     },
     {
@@ -8368,8 +9007,8 @@
      "mer": [
       "pl-10",
       "spelare-6",
-      "regler-11",
-      "malfest-8"
+      "malfest-8",
+      "regler-11"
      ]
     }
    ]

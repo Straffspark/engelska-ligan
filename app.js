@@ -60,14 +60,14 @@ function nyKupong(typ, namn, ids) {
   ga('#/kupong/1');
 }
 function blandadKupong() {
-  // En fråga ur varje tema. Osedda frågor först, sedan sådana man har svarat fel på.
-  const val = teman.map(t => {
+  // 13 frågor ur olika teman. Osedda frågor först, sedan sådana man har svarat fel på.
+  const val = blanda(teman).map(t => {
     const osedd = t.fragor.filter(f => !(f.id in sparat.svar));
     const fel = t.fragor.filter(f => sparat.svar[f.id] === 0);
     const ur = osedd.length ? osedd : fel.length ? fel : t.fragor;
-    return ur[Math.floor(Math.random() * ur.length)];
-  });
-  nyKupong('blandad', 'Blandad kupong', blanda(val).sort((a, b) => a.niva - b.niva).map(f => f.id));
+    return { f: ur[Math.floor(Math.random() * ur.length)], tur: osedd.length ? 0 : fel.length ? 1 : 2 };
+  }).sort((a, b) => a.tur - b.tur).slice(0, 13).map(v => v.f);
+  nyKupong('blandad', 'Blandad kupong', val.sort((a, b) => a.niva - b.niva).map(f => f.id));
 }
 const temaKupong = t => nyKupong(t.id, t.namn, t.fragor.map(f => f.id));
 const missar = () => [...fraga.keys()].filter(id => sparat.svar[id] === 0);
@@ -132,7 +132,7 @@ function start() {
   const kort = pagar
     ? `<h2>${esc(k.namn)}</h2><p>Du är på fråga ${Math.min(forstaObesvarade() + 1, k.ids.length)} av ${k.ids.length}.</p>${rutnat(k)}
        <button class="knapp" data-gor="fortsatt">Fortsätt</button><button class="lank" data-gor="blandad">Ny blandad kupong</button>`
-    : `<h2>Blandad kupong</h2><p>13 frågor, en ur varje tema.</p>${rutnat(borjad && k.typ === 'blandad' ? k : null)}
+    : `<h2>Blandad kupong</h2><p>13 frågor ur olika teman.</p>${rutnat(borjad && k.typ === 'blandad' ? k : null)}
        <button class="knapp" data-gor="blandad">Starta</button>`;
   app.innerHTML = `
     <div class="start-vanster">
@@ -141,7 +141,7 @@ function start() {
     </div>
     <section aria-labelledby="valj">
       <h2 class="rubrik-grund" id="valj">Välj tema</h2>
-      <p>${r || dj ? `Du har klarat ${r} av ${fraga.size} frågor och ${dj} av ${fraga.size * 3} fördjupningar.` : `13 teman med 13 frågor i varje. Till varje fråga finns tre fördjupningsfrågor.`}</p>
+      <p>${r || dj ? `Du har klarat ${r} av ${fraga.size} frågor och ${dj} av ${fraga.size * 3} fördjupningar.` : `${teman.length} teman med 13 frågor i varje. Till varje fråga finns tre fördjupningsfrågor.`}</p>
       <ul class="ark teman">
         ${fel.length ? `<li><button class="tema" data-gor="missar"><span class="tema-rad"><span class="tema-namn">Dina missar</span><span class="tema-antal">${plural(fel.length, 'fråga', 'frågor')}</span></span><span class="tema-text">Försök igen med dem du har svarat fel på</span></button></li>` : ''}
         ${teman.map(temaRad).join('')}
@@ -311,11 +311,12 @@ function om() {
   <article class="ark om"><h1 tabindex="-1" data-fokus>Om appen</h1>
     <p>Frågorna handlar om högsta och näst högsta divisionen i England: Football League från 1888, andradivisionen från 1892, Premier League från 1992 och Championship från 2004. ”Högsta divisionen” betyder alltså First Division fram till 1992 och Premier League därefter.</p>
     <h2>Så gick frågorna till</h2>
-    <p>377 av de 676 svaren är uträknade ur resultaten från drygt 108\u00a0000 ligamatcher. 94 är kontrollerade mot Wikipedia, Premier Leagues webbplats och svenska och engelska medier. De sista 205 är allmänt kända fakta som inte har slagits upp ett och ett.</p>
+    <p>377 av de 728 svaren är uträknade ur resultaten från drygt 108\u00a0000 ligamatcher. 142 är kontrollerade mot Wikipedia, Premier Leagues webbplats och svenska och engelska medier. De sista 209 är allmänt kända fakta som inte har slagits upp ett och ett.</p>
     <p>Uppgifterna gäller till och med säsongen 2025/26 om inget annat står i frågan.</p>
     <h2>Källor</h2>
     <p>Matchresultat: <a href="https://github.com/jalapic/engsoccerdata">engsoccerdata</a> av James P. Curley och <a href="https://github.com/openfootball/england">openfootball</a>.</p>
     <p>Rekord och spelarstatistik: Wikipedias sidor om <a href="https://en.wikipedia.org/wiki/Premier_League_records_and_statistics">Premier Leagues rekord</a>, <a href="https://en.wikipedia.org/wiki/List_of_English_football_first_tier_top_scorers">skyttekungar</a>, <a href="https://en.wikipedia.org/wiki/Football_records_and_statistics_in_England">engelska rekord</a>, <a href="https://en.wikipedia.org/wiki/List_of_English_football_championship-winning_managers">managers</a> och <a href="https://en.wikipedia.org/wiki/EFL_Championship">Championship</a>.</p>
+    <p>Arenor: Wikipedias sidor om <a href="https://en.wikipedia.org/wiki/List_of_Premier_League_stadiums">Premier Leagues arenor</a> och om varje arena för sig.</p>
     <h2>Dina resultat</h2>
     <p>De sparas bara i den här webbläsaren. Appen fungerar utan uppkoppling när den har öppnats en gång, och går att lägga på hemskärmen.</p>
     <button class="knapp" data-gor="nollstall">Nollställ mina resultat</button>
