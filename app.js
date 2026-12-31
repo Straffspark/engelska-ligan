@@ -25,6 +25,8 @@ async function hamta() {
 
 /* ---------- småverktyg ---------- */
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// Håller ihop ord som FA-cupen och klubb-VM, som annars kan brytas efter bindestrecket
+const txt = s => esc(s).replace(/\b(?:(?:FA|VM|A)-[a-zåäö]+|[a-z]+-[VE]M\b)/gi, '<span class="hel">$&</span>');
 const talAv = s => { const m = s.replace(/[\u00a0 ](?=\d{3}(?!\d))/g, '').match(/\d+(?:,\d+)?/); return m ? parseFloat(m[0].replace(',', '.')) : 0; };
 function slump(fro) {                      // samma frö ger alltid samma ordning
   let h = 2166136261;
@@ -119,8 +121,8 @@ function temaRad(t) {
   const s = t.fragor.map(f => sparat.svar[f.id]), ratt = s.filter(x => x === 1).length, sedda = s.filter(x => x !== undefined).length;
   const djup = t.fragor.map(f => sparat.djup[f.id] || []), harDjup = djup.some(d => d.some(x => x != null));
   return `<li><button class="tema" data-tema="${t.id}">
-    <span class="tema-rad"><span class="tema-namn">${esc(t.namn)}</span>${sedda ? `<span class="tema-antal">${ratt} av ${t.fragor.length}<span class="dold"> rätt</span></span>` : ''}</span>
-    <span class="tema-text">${esc(t.text)}</span>
+    <span class="tema-rad"><span class="tema-namn">${txt(t.namn)}</span>${sedda ? `<span class="tema-antal">${ratt} av ${t.fragor.length}<span class="dold"> rätt</span></span>` : ''}</span>
+    <span class="tema-text">${txt(t.text)}</span>
     <span class="remsa" aria-hidden="true">${s.map(x => `<i class="${x === 1 ? 'r' : x === 0 ? 'f' : ''}"></i>`).join('')}</span>
     ${harDjup ? `<span class="remsa djup" aria-hidden="true">${djup.map(d => `<b>${[0, 1, 2].map(i => `<u class="${d[i] === 1 ? 'r' : ''}"></u>`).join('')}</b>`).join('')}</span>` : ''}
   </button></li>`;
@@ -130,7 +132,7 @@ function start() {
   const fel = missar(), r = Object.values(sparat.svar).filter(x => x === 1).length;
   const dj = Object.values(sparat.djup).flat().filter(x => x === 1).length;
   const kort = pagar
-    ? `<h2>${esc(k.namn)}</h2><p>Du är på fråga ${Math.min(forstaObesvarade() + 1, k.ids.length)} av ${k.ids.length}.</p>${rutnat(k)}
+    ? `<h2>${txt(k.namn)}</h2><p>Du är på fråga ${Math.min(forstaObesvarade() + 1, k.ids.length)} av ${k.ids.length}.</p>${rutnat(k)}
        <button class="knapp" data-gor="fortsatt">Fortsätt</button><button class="lank" data-gor="blandad">Ny blandad kupong</button>`
     : `<h2>Blandad kupong</h2><p>13 frågor ur olika teman.</p>${rutnat(borjad && k.typ === 'blandad' ? k : null)}
        <button class="knapp" data-gor="blandad">Starta</button>`;
@@ -165,10 +167,10 @@ function alternativ(f, nyckel, mitt) {
   const o = ordning(f, nyckel), klar = mitt !== undefined && mitt !== null;
   return `<div class="svar" role="group" aria-label="Svarsalternativ">${o.map((s, i) => {
     const klass = !klar ? '' : s === 0 ? 'ratt' : i === mitt ? 'fel' : 'ovrig';
-    return `<button class="alt ${klass}" data-i="${i}" ${klar ? 'aria-disabled="true"' : ''}><span class="tecken"><b>${TECKEN[i]}</b>${klar && i === mitt ? ring() : ''}</span><span class="txt">${esc(f.svar[s])}${klar && s === 0 ? '<span class="dold"> (rätt svar)</span>' : klar && i === mitt ? '<span class="dold"> (ditt svar)</span>' : ''}</span></button>`;
+    return `<button class="alt ${klass}" data-i="${i}" ${klar ? 'aria-disabled="true"' : ''}><span class="tecken"><b>${TECKEN[i]}</b>${klar && i === mitt ? ring() : ''}</span><span class="txt">${txt(f.svar[s])}${klar && s === 0 ? '<span class="dold"> (rätt svar)</span>' : klar && i === mitt ? '<span class="dold"> (ditt svar)</span>' : ''}</span></button>`;
   }).join('')}</div>`;
 }
-const besked = (f, ok, nytt) => `<div class="besked ${nytt ? 'nytt' : ''}"><h2>${ok ? 'Rätt' : 'Fel'}</h2><p>${ok ? '' : `Rätt svar: ${esc(f.svar[0])}. `}${esc(f.fakta)}</p></div>`;
+const besked = (f, ok, nytt) => `<div class="besked ${nytt ? 'nytt' : ''}"><h2>${ok ? 'Rätt' : 'Fel'}</h2><p>${ok ? '' : `Rätt svar: ${txt(f.svar[0])}. `}${txt(f.fakta)}</p></div>`;
 
 // Vad som är den aktuella frågan på varje nivå, och var svaret sparas.
 function lage(v) {
@@ -231,27 +233,27 @@ function visaFraga(v, inpass) {
   if ((v.djup !== undefined || v.vidare) && k.svar[v.id] === undefined) return ga(v.bas);
   if (v.djup !== undefined && v.sido && k.sido[v.sido] === undefined) return ga(`${v.bas}/vidare/${v.sido}`);
 
-  const topp = `<div class="topp pa-grund"><a href="#/">${tillbakaPil}Kuponger</a><span>${esc(k.namn)}</span></div>`;
+  const topp = `<div class="topp pa-grund"><a href="#/">${tillbakaPil}Kuponger</a><span>${txt(k.namn)}</span></div>`;
   let mitt;
   if (v.vidare && !v.sido) {
     const l3 = vidareLista(v);
-    mitt = `<a class="forald" href="${v.bas}">${esc(rot.fraga)} <strong>${esc(rot.svar[0])}</strong></a>
+    mitt = `<a class="forald" href="${v.bas}">${txt(rot.fraga)} <strong>${txt(rot.svar[0])}</strong></a>
       <article class="ark rosa ${inpass}"><div class="nivarad"><h2 tabindex="-1" data-fokus>Gräv vidare</h2></div>
-      ${l3.length ? `<p>Frågor från andra delar av historien som hänger ihop med den här.</p><ul class="sparlista">${l3.map(id => `<li><a class="spar" href="${v.bas}/vidare/${id}"><span class="spar-text">${esc(fraga.get(id).fraga)}</span></a></li>`).join('')}</ul>` : '<p>Här finns inga fler frågor just nu. Fortsätt med kupongen, så dyker det upp nya spår.</p>'}</article>`;
+      ${l3.length ? `<p>Frågor från andra delar av historien som hänger ihop med den här.</p><ul class="sparlista">${l3.map(id => `<li><a class="spar" href="${v.bas}/vidare/${id}"><span class="spar-text">${txt(fraga.get(id).fraga)}</span></a></li>`).join('')}</ul>` : '<p>Här finns inga fler frågor just nu. Fortsätt med kupongen, så dyker det upp nya spår.</p>'}</article>`;
   } else if (v.djup !== undefined) {
     const id = v.sido || v.id, over = fraga.get(id);
-    mitt = `<a class="forald" ${v.sido ? 'style="background:var(--rosa)"' : ''} href="${v.sido ? `${v.bas}/vidare/${v.sido}` : v.bas}">${esc(over.fraga)} <strong>${esc(over.svar[0])}</strong></a>
+    mitt = `<a class="forald" ${v.sido ? 'style="background:var(--rosa)"' : ''} href="${v.sido ? `${v.bas}/vidare/${v.sido}` : v.bas}">${txt(over.fraga)} <strong>${txt(over.svar[0])}</strong></a>
       <article class="ark gul hog ${inpass}"><div class="nivarad"><p>Fördjupning</p>${djupRutor(id, v.djup)}</div>
-      <h1 class="fraga" tabindex="-1" data-fokus>${esc(l.f.fraga)}</h1>${alternativ(l.f, l.nyckel, l.mitt)}
+      <h1 class="fraga" tabindex="-1" data-fokus>${txt(l.f.fraga)}</h1>${alternativ(l.f, l.nyckel, l.mitt)}
       <div class="dom" aria-live="polite">${klar ? besked(l.f, l.mitt === rattIndex(l.f, l.nyckel)) : ''}</div></article>`;
   } else if (v.sido) {
-    mitt = `<article class="ark rosa ${inpass}"><div class="nivarad"><p>${esc(l.f.tema.namn)}</p></div>
-      <h1 class="fraga" tabindex="-1" data-fokus>${esc(l.f.fraga)}</h1>${alternativ(l.f, l.nyckel, l.mitt)}
+    mitt = `<article class="ark rosa ${inpass}"><div class="nivarad"><p>${txt(l.f.tema.namn)}</p></div>
+      <h1 class="fraga" tabindex="-1" data-fokus>${txt(l.f.fraga)}</h1>${alternativ(l.f, l.nyckel, l.mitt)}
       <div class="dom" aria-live="polite">${klar ? besked(l.f, l.mitt === rattIndex(l.f, l.nyckel)) : ''}</div></article>`;
   } else {
     mitt = `<article class="ark hog ${inpass}">${kupongRad(v.n)}
-      ${k.typ === 'blandad' || k.typ === 'missar' ? `<p class="tema-lapp">${esc(rot.tema.namn)}</p>` : ''}
-      <h1 class="fraga" tabindex="-1" data-fokus><span class="dold">Fråga ${v.n + 1} av ${k.ids.length}. </span>${esc(rot.fraga)}</h1>${alternativ(l.f, l.nyckel, l.mitt)}
+      ${k.typ === 'blandad' || k.typ === 'missar' ? `<p class="tema-lapp">${txt(rot.tema.namn)}</p>` : ''}
+      <h1 class="fraga" tabindex="-1" data-fokus><span class="dold">Fråga ${v.n + 1} av ${k.ids.length}. </span>${txt(rot.fraga)}</h1>${alternativ(l.f, l.nyckel, l.mitt)}
       ${!klar && v.n === 0 ? '<p class="tips tangent">Du kan också svara med tangenterna 1, X och 2.</p>' : ''}
       <div class="dom" aria-live="polite">${klar ? besked(l.f, l.mitt === rattIndex(l.f, l.nyckel)) : ''}</div></article>`;
   }
@@ -295,28 +297,29 @@ function facit() {
   let dj = 0, djR = 0;
   for (const [id, d] of Object.entries(k.djup)) d.forEach((x, i) => { if (x != null) { dj++; if (x === rattIndex(fraga.get(id).fordjupning[i], `${id}/${i}`)) djR++; } });
   const ti = teman.findIndex(t => t.id === k.typ), nt = ti >= 0 ? teman[(ti + 1) % teman.length] : null;
-  app.innerHTML = `<div class="topp pa-grund"><a href="#/">${tillbakaPil}Kuponger</a><span>${esc(k.namn)}</span></div>
+  app.innerHTML = `<div class="topp pa-grund"><a href="#/">${tillbakaPil}Kuponger</a><span>${txt(k.namn)}</span></div>
     <article class="ark"><h1 class="poang" tabindex="-1" data-fokus><b>${r}</b><span>rätt av ${k.ids.length}</span></h1>
       <p class="omdome">${omdome(r, k.ids.length)}</p>${dj ? `<p class="omdome djup">Fördjupningar: ${djR} rätt av ${dj}.</p>` : ''}
       <ol class="facit">${k.ids.map((id, i) => {
         const f = fraga.get(id), ratt = rattIndex(f, id), mitt = k.svar[id];
-        return `<li><a class="facit-rad" href="#/kupong/${i + 1}"><span class="facit-nr">${i + 1}</span><span class="facit-fraga">${esc(f.fraga)}</span><span class="facit-tecken" aria-label="${mitt === ratt ? 'Rätt' : 'Fel'}. Rätt svar: ${esc(f.svar[0])}">${TECKEN.map((t, j) => `<span class="ruta ${j === ratt ? 'ratt' : j === mitt ? 'fel' : ''}" aria-hidden="true">${t}${j === mitt ? ring() : ''}</span>`).join('')}</span></a></li>`;
+        return `<li><a class="facit-rad" href="#/kupong/${i + 1}"><span class="facit-nr">${i + 1}</span><span class="facit-fraga">${txt(f.fraga)}</span><span class="facit-tecken" aria-label="${mitt === ratt ? 'Rätt' : 'Fel'}. Rätt svar: ${esc(f.svar[0])}">${TECKEN.map((t, j) => `<span class="ruta ${j === ratt ? 'ratt' : j === mitt ? 'fel' : ''}" aria-hidden="true">${t}${j === mitt ? ring() : ''}</span>`).join('')}</span></a></li>`;
       }).join('')}</ol></article>
-    <nav class="val" aria-label="Gå vidare">${fel.length ? '<button class="knapp" data-gor="missar-nu">Öva på missarna</button>' : ''}${nt ? `<button class="knapp" data-tema="${nt.id}"><span>Nästa tema<small>${esc(nt.namn)}</small></span></button>` : '<button class="knapp" data-gor="blandad">Ny blandad kupong</button>'}</nav>`;
+    <nav class="val" aria-label="Gå vidare">${fel.length ? '<button class="knapp" data-gor="missar-nu">Öva på missarna</button>' : ''}${nt ? `<button class="knapp" data-tema="${nt.id}"><span>Nästa tema<small>${txt(nt.namn)}</small></span></button>` : '<button class="knapp" data-gor="blandad">Ny blandad kupong</button>'}</nav>`;
 }
 
 /* ---------- om appen ---------- */
 function om() {
   app.innerHTML = `<div class="topp pa-grund"><a href="#/">${tillbakaPil}Kuponger</a></div>
   <article class="ark om"><h1 tabindex="-1" data-fokus>Om appen</h1>
-    <p>Frågorna handlar om högsta och näst högsta divisionen i England: Football League från 1888, andradivisionen från 1892, Premier League från 1992 och Championship från 2004. ”Högsta divisionen” betyder alltså First Division fram till 1992 och Premier League därefter. Ett tema följer de engelska lagen ut i Europa.</p>
+    <p>Frågorna handlar om högsta och näst högsta divisionen i England: Football League från 1888, andradivisionen från 1892, Premier League från 1992 och Championship från 2004. ”Högsta divisionen” betyder alltså First Division fram till 1992 och Premier League därefter. Två teman handlar om cuperna: ett om FA-cupen och Ligacupen, ett om de engelska lagen i Europa.</p>
     <h2>Så gick frågorna till</h2>
-    <p>408 av de 832 svaren är uträknade ur resultaten från drygt 108\u00a0000 ligamatcher och 2\u00a0900 matcher i Europa. 198 är kontrollerade mot Wikipedia, Premier Leagues webbplats och svenska och engelska medier. De sista 226 är allmänt kända fakta som inte har slagits upp ett och ett.</p>
+    <p>428 av de 884 svaren är uträknade ur resultaten från drygt 108\u00a0000 ligamatcher, nära 26\u00a0000 cupmatcher och 2\u00a0900 matcher i Europa. 225 är kontrollerade mot Wikipedia, Premier Leagues webbplats och svenska och engelska medier. De sista 231 är allmänt kända fakta som inte har slagits upp ett och ett.</p>
     <p>Uppgifterna gäller till och med säsongen 2025/26 om inget annat står i frågan.</p>
     <h2>Källor</h2>
     <p>Matchresultat: <a href="https://github.com/jalapic/engsoccerdata">engsoccerdata</a> av James P. Curley, <a href="https://github.com/openfootball/england">openfootball</a> och <a href="https://github.com/schochastics/football-data">football-data</a> av David Schoch.</p>
     <p>Rekord och spelarstatistik: Wikipedias sidor om <a href="https://en.wikipedia.org/wiki/Premier_League_records_and_statistics">Premier Leagues rekord</a>, <a href="https://en.wikipedia.org/wiki/List_of_English_football_first_tier_top_scorers">skyttekungar</a>, <a href="https://en.wikipedia.org/wiki/Football_records_and_statistics_in_England">engelska rekord</a>, <a href="https://en.wikipedia.org/wiki/List_of_English_football_championship-winning_managers">managers</a> och <a href="https://en.wikipedia.org/wiki/EFL_Championship">Championship</a>.</p>
     <p>Arenor: Wikipedias sidor om <a href="https://en.wikipedia.org/wiki/List_of_Premier_League_stadiums">Premier Leagues arenor</a> och om varje arena för sig.</p>
+    <p>FA-cupen och Ligacupen: Wikipedias sidor om <a href="https://en.wikipedia.org/wiki/FA_Cup">FA-cupen</a>, <a href="https://en.wikipedia.org/wiki/EFL_Cup">Ligacupen</a> och om varje final för sig.</p>
     <p>Europa: Wikipedias sida om <a href="https://en.wikipedia.org/wiki/English_football_clubs_in_international_competitions">engelska klubbar i internationella cuper</a>.</p>
     <h2>Dina resultat</h2>
     <p>De sparas bara i den här webbläsaren. Appen fungerar utan uppkoppling när den har öppnats en gång, och går att lägga på hemskärmen.</p>
