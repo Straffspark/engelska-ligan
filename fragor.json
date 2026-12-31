@@ -51,9 +51,9 @@
       "pl-3",
       "managers-1",
       "malfest-3",
+      "europa-3",
       "managers-4",
-      "malfest-4",
-      "pionjar-11"
+      "europa-1"
      ]
     },
     {
@@ -98,12 +98,12 @@
       }
      ],
      "mer": [
+      "europa-4",
       "svenskar-3",
       "andra-2",
       "uppner-1",
       "rekord-2",
-      "malfest-1",
-      "malfest-2"
+      "malfest-1"
      ]
     },
     {
@@ -395,6 +395,7 @@
       "uppner-8",
       "malfest-8",
       "uppner-11",
+      "europa-12",
       "regler-1"
      ]
     },
@@ -442,10 +443,10 @@
      "mer": [
       "managers-11",
       "arenor-3",
+      "forsvunna-3",
       "pionjar-9",
       "arenor-7",
-      "malfest-2",
-      "klubbar-8"
+      "malfest-2"
      ]
     },
     {
@@ -495,7 +496,7 @@
       "klubbar-11",
       "pionjar-8",
       "managers-4",
-      "skyttar-5"
+      "europa-1"
      ]
     },
     {
@@ -540,12 +541,12 @@
       }
      ],
      "mer": [
-      "klubbar-8",
-      "arenor-5",
-      "arenor-7",
-      "arenor-11",
       "pionjar-8",
-      "managers-4"
+      "managers-4",
+      "europa-1",
+      "pionjar-9",
+      "klubbar-8",
+      "arenor-5"
      ]
     },
     {
@@ -793,12 +794,12 @@
       }
      ],
      "mer": [
+      "andra-6",
       "malfest-4",
       "skyttar-9",
-      "andra-6",
+      "forsvunna-2",
       "skyttar-13",
-      "arenor-10",
-      "managers-6"
+      "arenor-10"
      ]
     },
     {
@@ -1043,11 +1044,11 @@
      ],
      "mer": [
       "managers-6",
+      "europa-5",
       "regler-3",
       "uppner-8",
       "rekord-2",
-      "andra-11",
-      "spelare-8"
+      "andra-11"
      ]
     },
     {
@@ -1192,11 +1193,11 @@
      ],
      "mer": [
       "pl-2",
+      "arenor-5",
       "uppner-7",
       "svenskar-8",
       "malfest-3",
-      "malfest-9",
-      "malfest-4"
+      "malfest-9"
      ]
     },
     {
@@ -1343,12 +1344,12 @@
       }
      ],
      "mer": [
+      "forsvunna-13",
       "klubbar-9",
+      "forsvunna-5",
       "malfest-4",
       "malfest-11",
-      "malfest-12",
-      "malfest-10",
-      "andra-4"
+      "malfest-12"
      ]
     },
     {
@@ -1392,11 +1393,11 @@
      ],
      "mer": [
       "mastare-9",
+      "europa-8",
       "malfest-7",
       "skyttar-10",
       "skyttar-12",
-      "pl-4",
-      "arenor-12"
+      "pl-4"
      ]
     },
     {
@@ -1440,12 +1441,12 @@
       }
      ],
      "mer": [
+      "europa-3",
       "mastare-1",
       "pl-3",
       "managers-1",
       "rekord-11",
-      "pl-10",
-      "arenor-12"
+      "pl-10"
      ]
     },
     {
@@ -1489,12 +1490,12 @@
       }
      ],
      "mer": [
+      "forsvunna-13",
       "malfest-1",
       "pionjar-11",
       "rekord-11",
-      "rekord-3",
-      "skyttar-9",
-      "mastare-1"
+      "forsvunna-2",
+      "rekord-3"
      ]
     },
     {
@@ -1588,11 +1589,11 @@
      ],
      "mer": [
       "pl-11",
+      "europa-4",
       "spelare-3",
+      "europa-8",
       "rekord-10",
-      "spelare-9",
-      "pionjar-1",
-      "pionjar-5"
+      "spelare-9"
      ]
     },
     {
@@ -1685,11 +1686,11 @@
      ],
      "mer": [
       "regler-12",
+      "europa-12",
       "pl-10",
       "regler-13",
       "mastare-8",
-      "uppner-11",
-      "regler-1"
+      "andra-7"
      ]
     },
     {
@@ -1735,9 +1736,9 @@
       "rekord-11",
       "rekord-8",
       "arenor-10",
+      "malfest-3",
       "managers-6",
-      "regler-3",
-      "malfest-3"
+      "uppner-8"
      ]
     },
     {
@@ -1782,10 +1783,10 @@
       }
      ],
      "mer": [
+      "forsvunna-13",
       "skyttar-13",
       "andra-11",
       "pionjar-7",
-      "pionjar-8",
       "managers-13",
       "spelare-5"
      ]
@@ -1833,11 +1834,11 @@
      ],
      "mer": [
       "malfest-12",
+      "skyttar-10",
       "skyttar-12",
       "pl-4",
-      "andra-1",
-      "andra-4",
-      "andra-7"
+      "arenor-12",
+      "andra-1"
      ]
     },
     {
@@ -1882,10 +1883,10 @@
      "mer": [
       "malfest-11",
       "klubbar-12",
+      "pl-4",
       "pl-9",
-      "arenor-4",
-      "uppner-5",
-      "uppner-9"
+      "pionjar-7",
+      "arenor-4"
      ]
     },
     {
@@ -1931,10 +1932,10 @@
      "mer": [
       "skyttar-7",
       "pl-5",
-      "pionjar-8",
       "pionjar-2",
-      "skyttar-6",
-      "pl-8"
+      "pionjar-8",
+      "skyttar-3",
+      "spelare-10"
      ]
     }
    ]
@@ -1989,9 +1990,9 @@
       "pl-4",
       "svenskar-1",
       "skyttar-12",
+      "europa-10",
       "pl-6",
-      "arenor-12",
-      "andra-7"
+      "arenor-12"
      ]
     },
     {
@@ -2037,11 +2038,11 @@
      ],
      "mer": [
       "malfest-5",
+      "pionjar-7",
+      "rekord-10",
       "andra-7",
       "rekord-12",
-      "andra-13",
-      "pionjar-7",
-      "rekord-10"
+      "andra-13"
      ]
     },
     {
@@ -2088,8 +2089,8 @@
      "mer": [
       "andra-13",
       "malfest-5",
-      "pionjar-7",
       "rekord-12",
+      "pionjar-7",
       "skyttar-11",
       "malfest-13"
      ]
@@ -2138,8 +2139,8 @@
      "mer": [
       "spelare-4",
       "arenor-7",
-      "rekord-10",
       "andra-7",
+      "rekord-10",
       "skyttar-6",
       "skyttar-2"
      ]
@@ -2234,12 +2235,12 @@
       }
      ],
      "mer": [
+      "europa-11",
+      "europa-8",
       "skyttar-7",
-      "malfest-13",
-      "pl-8",
-      "managers-10",
+      "rekord-10",
       "andra-7",
-      "malfest-2"
+      "malfest-13"
      ]
     },
     {
@@ -2283,12 +2284,12 @@
       }
      ],
      "mer": [
+      "forsvunna-10",
       "uppner-12",
       "malfest-13",
       "skyttar-6",
       "pl-5",
-      "managers-10",
-      "andra-4"
+      "rekord-10"
      ]
     },
     {
@@ -2381,9 +2382,9 @@
       }
      ],
      "mer": [
-      "rekord-3",
+      "forsvunna-2",
       "malfest-4",
-      "skyttar-11"
+      "rekord-3"
      ]
     },
     {
@@ -2430,9 +2431,9 @@
       "pl-4",
       "arenor-12",
       "malfest-12",
-      "malfest-2",
       "malfest-11",
-      "spelare-1"
+      "malfest-2",
+      "skyttar-12"
      ]
     },
     {
@@ -2475,12 +2476,12 @@
       }
      ],
      "mer": [
+      "pionjar-7",
       "andra-4",
       "mastare-10",
       "mastare-6",
       "svenskar-4",
-      "malfest-5",
-      "rekord-12"
+      "malfest-5"
      ]
     },
     {
@@ -2526,9 +2527,9 @@
       "skyttar-1",
       "pl-11",
       "managers-5",
+      "malfest-11",
       "malfest-2",
-      "arenor-12",
-      "andra-7"
+      "arenor-12"
      ]
     },
     {
@@ -2629,11 +2630,11 @@
      ],
      "mer": [
       "spelare-4",
+      "pl-8",
       "andra-3",
       "pionjar-4",
       "arenor-1",
-      "managers-9",
-      "svenskar-2"
+      "forsvunna-1"
      ]
     },
     {
@@ -2678,11 +2679,11 @@
      ],
      "mer": [
       "mastare-7",
-      "rekord-5",
       "svenskar-9",
+      "rekord-5",
       "rekord-6",
-      "managers-7",
-      "uppner-3"
+      "spelare-5",
+      "managers-7"
      ]
     },
     {
@@ -2730,7 +2731,7 @@
       "malfest-6",
       "spelare-8",
       "spelare-13",
-      "pl-11"
+      "rekord-9"
      ]
     },
     {
@@ -2776,9 +2777,9 @@
       "spelare-1",
       "skyttar-4",
       "arenor-7",
+      "pionjar-4",
       "arenor-1",
-      "managers-9",
-      "svenskar-2"
+      "forsvunna-1"
      ]
     },
     {
@@ -2824,10 +2825,10 @@
      "mer": [
       "uppner-8",
       "svenskar-9",
+      "europa-6",
       "regler-7",
       "pl-7",
-      "arenor-13",
-      "managers-10"
+      "arenor-13"
      ]
     },
     {
@@ -2921,10 +2922,10 @@
      "mer": [
       "spelare-11",
       "spelare-6",
+      "pionjar-9",
       "pionjar-12",
       "klubbar-2",
-      "mastare-2",
-      "svenskar-13"
+      "mastare-2"
      ]
     },
     {
@@ -3018,12 +3019,12 @@
       }
      ],
      "mer": [
+      "europa-6",
+      "regler-7",
       "pionjar-1",
       "pionjar-5",
       "managers-13",
-      "svenskar-12",
-      "regler-2",
-      "pionjar-13"
+      "svenskar-12"
      ]
     },
     {
@@ -3118,11 +3119,11 @@
      ],
      "mer": [
       "spelare-7",
+      "spelare-6",
       "pionjar-13",
       "regler-7",
-      "spelare-6",
-      "spelare-9",
-      "spelare-5"
+      "europa-6",
+      "spelare-9"
      ]
     },
     {
@@ -3169,8 +3170,8 @@
       "andra-2",
       "pl-13",
       "arenor-9",
-      "uppner-6",
       "uppner-1",
+      "uppner-6",
       "svenskar-3"
      ]
     },
@@ -3218,8 +3219,8 @@
       "pl-2",
       "klubbar-5",
       "spelare-3",
-      "rekord-12",
-      "skyttar-13"
+      "managers-13",
+      "rekord-12"
      ]
     }
    ]
@@ -3273,11 +3274,11 @@
      ],
      "mer": [
       "klubbar-8",
+      "forsvunna-4",
+      "svenskar-8",
       "regler-6",
       "klubbar-11",
-      "mastare-10",
-      "svenskar-8",
-      "pl-2"
+      "mastare-10"
      ]
     },
     {
@@ -3322,10 +3323,10 @@
      "mer": [
       "svenskar-8",
       "managers-7",
-      "uppner-7",
       "regler-6",
-      "spelare-13",
-      "rekord-11"
+      "rekord-11",
+      "uppner-7",
+      "spelare-13"
      ]
     },
     {
@@ -3374,9 +3375,9 @@
       "managers-1",
       "mastare-1",
       "malfest-3",
+      "europa-3",
       "pionjar-11",
-      "mastare-11",
-      "pionjar-8"
+      "europa-11"
      ]
     },
     {
@@ -3423,9 +3424,9 @@
       "skyttar-10",
       "skyttar-1",
       "skyttar-8",
+      "malfest-11",
       "malfest-2",
-      "arenor-12",
-      "skyttar-12"
+      "arenor-12"
      ]
     },
     {
@@ -3470,12 +3471,12 @@
       }
      ],
      "mer": [
-      "skyttar-7",
       "malfest-13",
-      "mastare-10",
+      "skyttar-7",
       "klubbar-11",
-      "managers-10",
-      "pl-1"
+      "mastare-10",
+      "pl-1",
+      "spelare-10"
      ]
     },
     {
@@ -3518,12 +3519,12 @@
       }
      ],
      "mer": [
+      "europa-10",
       "pionjar-6",
       "mastare-7",
       "rekord-5",
       "regler-1",
-      "skyttar-1",
-      "svenskar-4"
+      "skyttar-1"
      ]
     },
     {
@@ -3569,10 +3570,10 @@
      "mer": [
       "klubbar-6",
       "arenor-11",
+      "forsvunna-1",
       "uppner-2",
       "uppner-3",
-      "uppner-9",
-      "uppner-10"
+      "uppner-9"
      ]
     },
     {
@@ -3618,9 +3619,9 @@
       "arenor-1",
       "arenor-3",
       "klubbar-9",
-      "arenor-4",
-      "arenor-8",
-      "managers-10"
+      "forsvunna-5",
+      "forsvunna-3",
+      "europa-11"
      ]
     },
     {
@@ -3717,10 +3718,10 @@
      "mer": [
       "managers-8",
       "malfest-8",
-      "arenor-12",
       "regler-13",
+      "arenor-12",
       "malfest-3",
-      "svenskar-4"
+      "skyttar-11"
      ]
     },
     {
@@ -3765,11 +3766,11 @@
      ],
      "mer": [
       "managers-5",
+      "europa-3",
       "malfest-6",
-      "spelare-3",
+      "europa-8",
       "skyttar-12",
-      "spelare-12",
-      "klubbar-3"
+      "spelare-3"
      ]
     },
     {
@@ -3817,8 +3818,8 @@
       "uppner-3",
       "regler-9",
       "malfest-5",
-      "andra-6",
-      "pl-13"
+      "forsvunna-6",
+      "andra-6"
      ]
     },
     {
@@ -3861,12 +3862,12 @@
       }
      ],
      "mer": [
-      "andra-13",
-      "regler-8",
+      "forsvunna-8",
+      "forsvunna-6",
+      "europa-12",
       "spelare-12",
-      "uppner-6",
-      "andra-6",
-      "arenor-9"
+      "uppner-1",
+      "uppner-6"
      ]
     }
    ]
@@ -3920,10 +3921,10 @@
      "mer": [
       "pionjar-4",
       "klubbar-6",
-      "klubbar-5",
       "klubbar-8",
-      "malfest-11",
-      "andra-4"
+      "forsvunna-7",
+      "forsvunna-12",
+      "klubbar-5"
      ]
     },
     {
@@ -4014,12 +4015,12 @@
       }
      ],
      "mer": [
-      "pl-7",
-      "uppner-10",
       "pl-9",
+      "pl-7",
       "uppner-2",
+      "uppner-10",
       "uppner-3",
-      "uppner-9"
+      "uppner-7"
      ]
     },
     {
@@ -4067,9 +4068,9 @@
       "managers-2",
       "svenskar-4",
       "uppner-12",
-      "malfest-11",
-      "andra-1",
-      "pl-10"
+      "forsvunna-7",
+      "forsvunna-12",
+      "skyttar-11"
      ]
     },
     {
@@ -4115,10 +4116,10 @@
      "mer": [
       "rekord-1",
       "malfest-5",
+      "forsvunna-7",
+      "forsvunna-12",
       "malfest-11",
-      "andra-1",
-      "andra-4",
-      "andra-7"
+      "andra-1"
      ]
     },
     {
@@ -4166,11 +4167,11 @@
      ],
      "mer": [
       "rekord-13",
+      "klubbar-5",
+      "rekord-3",
       "pl-13",
       "pl-12",
-      "rekord-3",
-      "klubbar-5",
-      "regler-8"
+      "forsvunna-6"
      ]
     },
     {
@@ -4217,8 +4218,8 @@
       "klubbar-3",
       "arenor-13",
       "regler-5",
-      "malfest-8",
-      "regler-12",
+      "skyttar-6",
+      "forsvunna-12",
       "skyttar-13"
      ]
     },
@@ -4265,8 +4266,8 @@
      ],
      "mer": [
       "spelare-8",
-      "managers-10",
       "spelare-3",
+      "managers-10",
       "uppner-2",
       "rekord-9",
       "spelare-9"
@@ -4317,8 +4318,8 @@
       "klubbar-13",
       "malfest-7",
       "arenor-6",
-      "managers-12",
-      "rekord-7"
+      "rekord-7",
+      "managers-12"
      ]
     },
     {
@@ -4363,11 +4364,11 @@
      ],
      "mer": [
       "pl-9",
+      "pionjar-12",
       "klubbar-1",
       "klubbar-2",
-      "pionjar-12",
-      "klubbar-13",
-      "andra-1"
+      "forsvunna-12",
+      "klubbar-13"
      ]
     },
     {
@@ -4412,11 +4413,11 @@
      ],
      "mer": [
       "pionjar-10",
-      "pionjar-2",
-      "svenskar-5",
       "rekord-2",
-      "rekord-8",
-      "pionjar-8"
+      "svenskar-5",
+      "managers-13",
+      "pionjar-2",
+      "rekord-8"
      ]
     },
     {
@@ -4464,9 +4465,9 @@
       "mastare-5",
       "pionjar-10",
       "uppner-4",
-      "andra-1",
-      "arenor-8",
-      "managers-12"
+      "forsvunna-12",
+      "forsvunna-7",
+      "malfest-11"
      ]
     },
     {
@@ -4514,9 +4515,9 @@
       "skyttar-3",
       "mastare-12",
       "pl-13",
+      "forsvunna-8",
       "pionjar-6",
-      "skyttar-11",
-      "skyttar-2"
+      "skyttar-11"
      ]
     }
    ]
@@ -4571,8 +4572,8 @@
       "klubbar-12",
       "klubbar-7",
       "spelare-9",
-      "svenskar-12",
-      "regler-2"
+      "managers-13",
+      "svenskar-12"
      ]
     },
     {
@@ -4618,9 +4619,9 @@
      "mer": [
       "rekord-2",
       "mastare-13",
+      "malfest-13",
       "andra-11",
       "klubbar-7",
-      "malfest-13",
       "pionjar-8"
      ]
     },
@@ -4666,8 +4667,8 @@
      "mer": [
       "arenor-2",
       "arenor-6",
-      "klubbar-1",
       "klubbar-2",
+      "klubbar-1",
       "klubbar-12",
       "spelare-10"
      ]
@@ -4717,8 +4718,8 @@
       "klubbar-6",
       "klubbar-8",
       "klubbar-5",
-      "managers-9",
-      "svenskar-2"
+      "forsvunna-11",
+      "managers-9"
      ]
     },
     {
@@ -4764,9 +4765,9 @@
       "pionjar-1",
       "klubbar-7",
       "spelare-9",
+      "managers-13",
       "svenskar-12",
-      "regler-2",
-      "managers-13"
+      "regler-2"
      ]
     },
     {
@@ -4811,11 +4812,11 @@
      ],
      "mer": [
       "pl-6",
-      "mastare-12",
-      "regler-1",
       "andra-13",
-      "klubbar-7",
-      "rekord-5"
+      "mastare-12",
+      "rekord-5",
+      "regler-1",
+      "klubbar-7"
      ]
     },
     {
@@ -4860,12 +4861,12 @@
       }
      ],
      "mer": [
+      "skyttar-11",
       "arenor-4",
+      "forsvunna-9",
       "uppner-5",
       "svenskar-6",
-      "skyttar-11",
-      "uppner-9",
-      "skyttar-2"
+      "managers-13"
      ]
     },
     {
@@ -4910,11 +4911,11 @@
      ],
      "mer": [
       "managers-13",
-      "mastare-11",
       "malfest-13",
+      "mastare-11",
       "svenskar-12",
       "regler-2",
-      "spelare-13"
+      "andra-11"
      ]
     },
     {
@@ -4958,12 +4959,12 @@
       }
      ],
      "mer": [
+      "forsvunna-4",
       "klubbar-8",
       "mastare-9",
       "arenor-7",
-      "arenor-5",
-      "arenor-11",
-      "mastare-11"
+      "forsvunna-6",
+      "arenor-5"
      ]
     },
     {
@@ -5008,11 +5009,11 @@
      ],
      "mer": [
       "uppner-4",
-      "andra-12",
       "andra-11",
+      "andra-12",
+      "uppner-5",
       "uppner-6",
-      "uppner-13",
-      "uppner-5"
+      "uppner-13"
      ]
     },
     {
@@ -5056,12 +5057,12 @@
       }
      ],
      "mer": [
-      "managers-12",
       "uppner-13",
+      "managers-12",
+      "europa-11",
       "pl-3",
       "malfest-4",
-      "mastare-1",
-      "arenor-8"
+      "mastare-1"
      ]
     },
     {
@@ -5106,8 +5107,8 @@
      ],
      "mer": [
       "klubbar-2",
-      "andra-10",
       "klubbar-1",
+      "andra-10",
       "klubbar-13",
       "svenskar-13",
       "mastare-2"
@@ -5157,8 +5158,8 @@
       "spelare-5",
       "pl-2",
       "rekord-12",
-      "skyttar-13",
-      "malfest-10"
+      "managers-13",
+      "skyttar-13"
      ]
     }
    ]
@@ -5258,12 +5259,12 @@
       }
      ],
      "mer": [
-      "pionjar-12",
       "klubbar-1",
+      "pionjar-12",
       "pionjar-3",
       "arenor-6",
-      "andra-10",
-      "arenor-7"
+      "arenor-7",
+      "andra-10"
      ]
     },
     {
@@ -5312,7 +5313,7 @@
       "andra-7",
       "regler-5",
       "malfest-8",
-      "regler-12"
+      "europa-12"
      ]
     },
     {
@@ -5402,8 +5403,8 @@
      ],
      "mer": [
       "andra-6",
-      "andra-1",
       "pionjar-4",
+      "andra-1",
       "spelare-13",
       "rekord-12",
       "pionjar-13"
@@ -5449,12 +5450,12 @@
       }
      ],
      "mer": [
+      "europa-7",
       "arenor-11",
+      "forsvunna-1",
       "pl-7",
       "svenskar-9",
-      "andra-1",
-      "pionjar-4",
-      "regler-4"
+      "pionjar-4"
      ]
     },
     {
@@ -5501,8 +5502,8 @@
       "svenskar-4",
       "regler-6",
       "arenor-13",
-      "pionjar-6",
       "pionjar-5",
+      "pionjar-6",
       "pionjar-2"
      ]
     },
@@ -5547,12 +5548,12 @@
       }
      ],
      "mer": [
+      "forsvunna-4",
       "pionjar-9",
       "pl-1",
-      "andra-1",
-      "arenor-5",
-      "mastare-11",
-      "pionjar-4"
+      "forsvunna-6",
+      "pionjar-4",
+      "andra-1"
      ]
     },
     {
@@ -5596,12 +5597,12 @@
       }
      ],
      "mer": [
+      "forsvunna-5",
       "arenor-1",
       "arenor-4",
       "arenor-8",
-      "pl-8",
-      "malfest-1",
-      "arenor-10"
+      "forsvunna-9",
+      "pl-8"
      ]
     },
     {
@@ -5646,10 +5647,10 @@
      "mer": [
       "arenor-5",
       "uppner-6",
-      "arenor-9",
-      "arenor-1",
-      "arenor-3",
-      "arenor-4"
+      "forsvunna-11",
+      "forsvunna-12",
+      "arenor-8",
+      "arenor-9"
      ]
     },
     {
@@ -5693,11 +5694,11 @@
       }
      ],
      "mer": [
+      "rekord-11",
+      "mastare-10",
       "arenor-5",
       "pl-5",
       "pl-1",
-      "rekord-11",
-      "mastare-10",
       "malfest-4"
      ]
     },
@@ -5847,10 +5848,10 @@
      "mer": [
       "pl-8",
       "klubbar-9",
+      "forsvunna-5",
+      "forsvunna-9",
       "arenor-3",
-      "arenor-4",
-      "arenor-8",
-      "managers-9"
+      "arenor-8"
      ]
     },
     {
@@ -5943,12 +5944,12 @@
       }
      ],
      "mer": [
+      "forsvunna-3",
       "pl-8",
       "mastare-9",
+      "forsvunna-10",
       "arenor-1",
-      "arenor-11",
-      "arenor-5",
-      "arenor-7"
+      "forsvunna-1"
      ]
     },
     {
@@ -5991,12 +5992,12 @@
       }
      ],
      "mer": [
+      "forsvunna-9",
       "klubbar-9",
+      "forsvunna-5",
       "arenor-8",
       "arenor-1",
-      "uppner-5",
-      "uppner-9",
-      "svenskar-6"
+      "uppner-5"
      ]
     },
     {
@@ -6041,11 +6042,11 @@
      ],
      "mer": [
       "klubbar-10",
+      "forsvunna-1",
+      "forsvunna-3",
       "uppner-6",
-      "arenor-11",
-      "arenor-3",
-      "klubbar-11",
-      "rekord-11"
+      "forsvunna-4",
+      "klubbar-11"
      ]
     },
     {
@@ -6092,8 +6093,8 @@
       "klubbar-12",
       "klubbar-2",
       "klubbar-1",
-      "arenor-2",
-      "spelare-10"
+      "spelare-10",
+      "regler-8"
      ]
     },
     {
@@ -6139,9 +6140,9 @@
       "svenskar-13",
       "pionjar-9",
       "svenskar-7",
+      "skyttar-4",
       "mastare-9",
-      "svenskar-3",
-      "svenskar-5"
+      "europa-8"
      ]
     },
     {
@@ -6185,11 +6186,11 @@
      ],
      "mer": [
       "regler-9",
-      "klubbar-9",
+      "forsvunna-9",
       "klubbar-3",
-      "arenor-4",
-      "arenor-1",
-      "pl-8"
+      "forsvunna-5",
+      "klubbar-9",
+      "arenor-4"
      ]
     },
     {
@@ -6233,12 +6234,12 @@
       }
      ],
      "mer": [
-      "regler-10",
       "regler-7",
+      "regler-10",
       "regler-12",
       "uppner-1",
       "uppner-6",
-      "svenskar-3"
+      "spelare-12"
      ]
     },
     {
@@ -6283,10 +6284,10 @@
      "mer": [
       "managers-6",
       "skyttar-13",
+      "europa-5",
       "regler-3",
       "malfest-9",
-      "rekord-3",
-      "rekord-8"
+      "regler-1"
      ]
     },
     {
@@ -6330,12 +6331,12 @@
       }
      ],
      "mer": [
+      "forsvunna-1",
+      "forsvunna-12",
       "pl-7",
-      "arenor-5",
-      "arenor-3",
-      "uppner-5",
-      "svenskar-13",
-      "klubbar-6"
+      "forsvunna-3",
+      "forsvunna-4",
+      "uppner-5"
      ]
     },
     {
@@ -6381,9 +6382,9 @@
       "managers-8",
       "pl-10",
       "malfest-3",
+      "malfest-11",
       "malfest-2",
-      "skyttar-12",
-      "skyttar-10"
+      "skyttar-12"
      ]
     },
     {
@@ -6430,8 +6431,648 @@
       "klubbar-7",
       "regler-5",
       "andra-7",
-      "malfest-8",
-      "managers-10"
+      "europa-12",
+      "malfest-8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forsvunna",
+   "namn": "Försvunna arenor",
+   "text": "Från Maine Road till White Hart Lane",
+   "fragor": [
+    {
+     "id": "forsvunna-1",
+     "niva": 1,
+     "fraga": "Varför hette West Hams gamla arena egentligen Boleyn Ground?",
+     "svar": [
+      "Efter ett hus förknippat med Anne Boleyn",
+      "Efter klubbens förste ordförande",
+      "Efter ett bryggeri i stadsdelen"
+     ],
+     "fakta": "Huset intill kallades Boleyn Castle. De flesta sa ändå Upton Park, efter stadsdelen.",
+     "fordjupning": [
+      {
+       "fraga": "Vad slog ner på West Hams plan i augusti 1944?",
+       "svar": [
+        "En flygande bomb",
+        "Ett brittiskt flygplan",
+        "Blixten"
+       ],
+       "fakta": "En tysk V1. Laget fick spela borta medan skadorna lagades och vann nio matcher i rad."
+      },
+      {
+       "fraga": "Vem nickade in det sista målet på Upton Park 2016?",
+       "svar": [
+        "Winston Reid",
+        "Andy Carroll",
+        "Dimitri Payet"
+       ],
+       "fakta": "3–2 mot Manchester United. Matchen började för sent, sedan Uniteds buss hade fått rutor krossade på vägen in."
+      },
+      {
+       "fraga": "Vem gjorde sin första landskamp för England på Upton Park 2003?",
+       "svar": [
+        "Wayne Rooney",
+        "Steven Gerrard",
+        "Joe Cole"
+       ],
+       "fakta": "Han var 17 år. England förlorade med 1–3 mot Australien."
+      }
+     ],
+     "mer": [
+      "arenor-11",
+      "forsvunna-3",
+      "arenor-7",
+      "arenor-3",
+      "arenor-5",
+      "pl-7"
+     ]
+    },
+    {
+     "id": "forsvunna-2",
+     "niva": 1,
+     "fraga": "Vem gjorde det sista ligamålet på Southamptons gamla arena The Dell 2001?",
+     "svar": [
+      "Matt Le Tissier",
+      "James Beattie",
+      "Kevin Davies"
+     ],
+     "fakta": "Han satte 3–2 mot Arsenal på volley i slutminuterna.",
+     "fordjupning": [
+      {
+       "fraga": "Vad fick The Dell 1950, som första arena i England?",
+       "svar": [
+        "Fast elljus",
+        "Tak över alla läktare",
+        "Elektrisk resultattavla"
+       ],
+       "fakta": "Den första matchen i ljuset var en vänskapsmatch mot Bournemouth."
+      },
+      {
+       "fraga": "Vad har bostadshusen där The Dell låg fått namn efter?",
+       "svar": [
+        "Klubbens spelare",
+        "Klubbens cupsegrar",
+        "De gamla läktarna"
+       ],
+       "fakta": "Ett av dem heter Le Tissier Court."
+      },
+      {
+       "fraga": "Vad var The Dell känd för i högsta divisionen på 1990-talet?",
+       "svar": [
+        "Minst plats för publik",
+        "Dyrast biljetter",
+        "Störst plan"
+       ],
+       "fakta": "Den tog drygt 15 000 åskådare."
+      }
+     ],
+     "mer": [
+      "regler-13",
+      "skyttar-9",
+      "malfest-4",
+      "rekord-3",
+      "arenor-12",
+      "arenor-9"
+     ]
+    },
+    {
+     "id": "forsvunna-3",
+     "niva": 1,
+     "fraga": "Vem gjorde det allra sista målet på Tottenhams gamla arena White Hart Lane 2017?",
+     "svar": [
+      "Wayne Rooney",
+      "Harry Kane",
+      "Zlatan Ibrahimović"
+     ],
+     "fakta": "Det hjälpte inte Manchester United, som förlorade med 1–2.",
+     "fordjupning": [
+      {
+       "fraga": "Hur många ligamatcher förlorade Tottenham på White Hart Lane den sista säsongen?",
+       "svar": [
+        "0",
+        "2",
+        "4"
+       ],
+       "ordna": true,
+       "fakta": "Det blev 17 segrar och två oavgjorda."
+      },
+      {
+       "fraga": "Vad låg på platsen innan Tottenham flyttade dit 1899?",
+       "svar": [
+        "En handelsträdgård",
+        "En kyrkogård",
+        "En galoppbana"
+       ],
+       "fakta": "Marken ägdes av ett bryggeri."
+      },
+      {
+       "fraga": "Vilken klubb delade White Hart Lane med Tottenham under andra världskriget?",
+       "svar": [
+        "Arsenal",
+        "Chelsea",
+        "West Ham"
+       ],
+       "fakta": "Arsenals arena Highbury hade tagits över av staten."
+      }
+     ],
+     "mer": [
+      "arenor-3",
+      "mastare-9",
+      "europa-11",
+      "forsvunna-1",
+      "arenor-11",
+      "arenor-7"
+     ]
+    },
+    {
+     "id": "forsvunna-4",
+     "niva": 1,
+     "fraga": "Vilken klubb lämnade Plough Lane 1991 och var sedan utan egen arena i tolv år?",
+     "svar": [
+      "Wimbledon",
+      "Millwall",
+      "Brentford"
+     ],
+     "fakta": "Klubben delade arena med Crystal Palace ända tills den flyttade till Milton Keynes 2003.",
+     "fordjupning": [
+      {
+       "fraga": "Hur många såg Wimbledon möta Everton i januari 1993, Premier Leagues minsta publik utanför pandemin?",
+       "svar": [
+        "3 039",
+        "6 039",
+        "9 039"
+       ],
+       "ordna": true,
+       "fakta": "Matchen spelades på Crystal Palaces arena Selhurst Park. Everton vann med 3–1."
+      },
+      {
+       "fraga": "Till vilken stad fanns det planer på att flytta Wimbledon 1995?",
+       "svar": [
+        "Dublin",
+        "Belfast",
+        "Cardiff"
+       ],
+       "fakta": "Förslaget väckte stora protester. I stället blev det Milton Keynes."
+      },
+      {
+       "fraga": "Hur långt från den gamla arenan ligger det nya Plough Lane, som AFC Wimbledon flyttade in på 2020?",
+       "svar": [
+        "200 meter",
+        "900 meter",
+        "1 600 meter"
+       ],
+       "ordna": true,
+       "fakta": "Det byggdes där det förut hade varit hundkapplöpningsbana."
+      }
+     ],
+     "mer": [
+      "klubbar-8",
+      "pionjar-9",
+      "forsvunna-6",
+      "arenor-11",
+      "arenor-7",
+      "arenor-5"
+     ]
+    },
+    {
+     "id": "forsvunna-5",
+     "niva": 2,
+     "fraga": "Vilken svensk gjorde det sista målet på Manchester Citys gamla arena Maine Road 2003?",
+     "svar": [
+      "Michael Svensson",
+      "Anders Svensson",
+      "Niclas Alexandersson"
+     ],
+     "fakta": "Mittbacken spelade i Southampton, som vann med 1–0.",
+     "fordjupning": [
+      {
+       "fraga": "Hur många såg Manchester City möta Stoke på Maine Road 1934, rekord för en engelsk klubbarena?",
+       "svar": [
+        "84 569",
+        "64 569",
+        "74 569"
+       ],
+       "ordna": true,
+       "fakta": "Det var i kvartsfinalen i FA-cupen. City vann med 1–0 och tog sedan hem hela cupen."
+      },
+      {
+       "fraga": "Varför spelade Manchester United sina första hemmamatcher i Europacupen på Maine Road?",
+       "svar": [
+        "Old Trafford saknade elljus",
+        "Old Trafford var för litet",
+        "Old Trafford byggdes om"
+       ],
+       "fakta": "Den allra första, mot Anderlecht 1956, slutade 10–0."
+      },
+      {
+       "fraga": "Vad hade hänt på Hyde Road, arenan som Manchester City lämnade 1923?",
+       "svar": [
+        "Huvudläktaren hade brunnit",
+        "Planen hade översvämmats",
+        "Hyran hade fördubblats"
+       ],
+       "fakta": "Det gick inte heller att bygga ut den."
+      }
+     ],
+     "mer": [
+      "klubbar-9",
+      "arenor-1",
+      "arenor-8",
+      "arenor-4",
+      "svenskar-2",
+      "svenskar-10"
+     ]
+    },
+    {
+     "id": "forsvunna-6",
+     "niva": 2,
+     "fraga": "Vilken klubb fick lämna sin arena 1997 utan att ha någon ny att flytta till?",
+     "svar": [
+      "Brighton",
+      "Southampton",
+      "Portsmouth"
+     ],
+     "fakta": "Goldstone Ground hade sålts för att betala skulder. En egen arena fick klubben igen först 2011.",
+     "fordjupning": [
+      {
+       "fraga": "Hur långt från Brighton låg arenan där laget spelade sina hemmamatcher 1997–1999?",
+       "svar": [
+        "11 mil",
+        "4 mil",
+        "25 mil"
+       ],
+       "ordna": true,
+       "fakta": "De fick dela arena med Gillingham i Kent."
+      },
+      {
+       "fraga": "Vad kostade det Brighton när fansen stormade planen i protest mot försäljningen?",
+       "svar": [
+        "Två poängs avdrag",
+        "Matcher utan publik",
+        "Uteslutning ur FA-cupen"
+       ],
+       "fakta": "Klubben klarade sig ändå kvar i ligan, i sista omgången."
+      },
+      {
+       "fraga": "Vilken blivande storstjärna gjorde sin första match för Manchester United på Goldstone Ground 1992?",
+       "svar": [
+        "David Beckham",
+        "Paul Scholes",
+        "Gary Neville"
+       ],
+       "fakta": "Han var 17 år och hoppade in i en match i ligacupen."
+      }
+     ],
+     "mer": [
+      "svenskar-11",
+      "forsvunna-4",
+      "pl-12",
+      "regler-8",
+      "pl-13",
+      "andra-6"
+     ]
+    },
+    {
+     "id": "forsvunna-7",
+     "niva": 2,
+     "fraga": "Vad ligger i dag där Bristol Rovers gamla arena Eastville låg?",
+     "svar": [
+      "Ett IKEA-varuhus",
+      "En flygplats",
+      "Ett universitet"
+     ],
+     "fakta": "Varuhuset byggdes sedan arenan hade rivits 1998.",
+     "fordjupning": [
+      {
+       "fraga": "Vad fanns bakom båda målen på Eastville?",
+       "svar": [
+        "Blomrabatter",
+        "Fontäner",
+        "Äppelträd"
+       ],
+       "fakta": "Bristol Rovers spelade där 1897–1986, 16 av säsongerna i andradivisionen."
+      },
+      {
+       "fraga": "Varför kallas Bristol Rovers fans för The Gasheads?",
+       "svar": [
+        "Arenan låg vid ett gasverk",
+        "Klubben bildades av gasverkare",
+        "De sålde gasballonger"
+       ],
+       "fakta": "Det började som ett skällsord från Bristol Citys fans. I dag bärs namnet med stolthet."
+      },
+      {
+       "fraga": "Vilka tävlade på banan runt planen på Eastville från 1928?",
+       "svar": [
+        "Vinthundar",
+        "Travhästar",
+        "Cyklister"
+       ],
+       "fakta": "På 1970-talet kördes det också speedway där."
+      }
+     ],
+     "mer": [
+      "uppner-10",
+      "forsvunna-12",
+      "andra-4",
+      "malfest-11",
+      "andra-12",
+      "andra-10"
+     ]
+    },
+    {
+     "id": "forsvunna-8",
+     "niva": 2,
+     "fraga": "Vilken skräll i VM 1966 skedde på Middlesbroughs gamla arena Ayresome Park?",
+     "svar": [
+      "Nordkorea slog Italien",
+      "Portugal slog Brasilien",
+      "Chile slog Sovjet"
+     ],
+     "fakta": "1–0 räckte för att skicka hem Italien och ta Nordkorea till kvartsfinal.",
+     "fordjupning": [
+      {
+       "fraga": "Vem gjorde Nordkoreas mål mot Italien?",
+       "svar": [
+        "Pak Doo-ik",
+        "Pak Seung-zin",
+        "Li Dong-woon"
+       ],
+       "fakta": "Enligt en seglivad myt var han tandläkare."
+      },
+      {
+       "fraga": "Vad tog Middlesbrough med sig till sin nya arena 1995?",
+       "svar": [
+        "Grindarna",
+        "Avsparkspunkten",
+        "Klockan"
+       ],
+       "fakta": "De står utanför Riverside Stadium."
+      },
+      {
+       "fraga": "Vem ritade Ayresome Park och läktare åt ett tjugotal andra klubbar?",
+       "svar": [
+        "Archibald Leitch",
+        "Norman Foster",
+        "Giles Gilbert Scott"
+       ],
+       "fakta": "Skotten hade börjat med att rita fabriker. Hans läktare från 1905 står kvar på Fulhams Craven Cottage."
+      }
+     ],
+     "mer": [
+      "europa-12",
+      "pl-13",
+      "andra-13",
+      "arenor-12",
+      "arenor-9",
+      "arenor-10"
+     ]
+    },
+    {
+     "id": "forsvunna-9",
+     "niva": 2,
+     "fraga": "Vad var The Roker Roar på Sunderlands gamla arena Roker Park?",
+     "svar": [
+      "Publikens vrål",
+      "Klubbens tidning",
+      "Vinden från havet"
+     ],
+     "fakta": "Tottenhams Danny Blanchflower skrev att inget annat kom upp i samma styrka.",
+     "fordjupning": [
+      {
+       "fraga": "Vad heter två av gatorna där Roker Park låg?",
+       "svar": [
+        "Goalmouth Close och Midfield Drive",
+        "Penalty Lane och Corner Road",
+        "Trophy Street och Victory Avenue"
+       ],
+       "fakta": "En tredje heter Promotion Close."
+      },
+      {
+       "fraga": "Vad grävdes upp på Roker Park 1997 och flyttades till den nya arenan?",
+       "svar": [
+        "Avsparkspunkten",
+        "Ena straffpunkten",
+        "En av hörnorna"
+       ],
+       "fakta": "Det gjorde Charlie Hurley, framröstad till klubbens främsta spelare under 1900-talet."
+      },
+      {
+       "fraga": "Vilket landslag förlorade med 2–13 mot England på Roker Park 1899?",
+       "svar": [
+        "Irland",
+        "Wales",
+        "Skottland"
+       ],
+       "fakta": "17 år tidigare hade England slagit samma motståndare med 13–0."
+      }
+     ],
+     "mer": [
+      "arenor-4",
+      "arenor-8",
+      "arenor-1",
+      "uppner-5",
+      "svenskar-6",
+      "klubbar-9"
+     ]
+    },
+    {
+     "id": "forsvunna-10",
+     "niva": 2,
+     "fraga": "Vad satte Leicester upp över planen på Filbert Street 1971?",
+     "svar": [
+      "Ett uppblåst plasttält",
+      "Ett flyttbart glastak",
+      "Ett nät mot fåglar"
+     ],
+     "fakta": "Det skyddade gräset mot regn och frost och användes till 1982.",
+     "fordjupning": [
+      {
+       "fraga": "Vilken spelare har gett namn åt vägen där Filbert Street låg?",
+       "svar": [
+        "Gary Lineker",
+        "Gordon Banks",
+        "Peter Shilton"
+       ],
+       "fakta": "Lineker Road går mellan husen där studenter bor i dag."
+      },
+      {
+       "fraga": "Vem gjorde det sista målet på Filbert Street 2002?",
+       "svar": [
+        "Matt Piper",
+        "Paul Dickov",
+        "Robbie Savage"
+       ],
+       "fakta": "2–1 mot Tottenham. Leicester hade redan åkt ur Premier League."
+      },
+      {
+       "fraga": "Hur många matcher behövde Arsenal och Sheffield Wednesday i FA-cupen 1979, de tre sista på Filbert Street?",
+       "svar": [
+        "5",
+        "3",
+        "7"
+       ],
+       "ordna": true,
+       "fakta": "Arsenal vann till slut med 2–0 och tog hem hela cupen den våren."
+      }
+     ],
+     "mer": [
+      "skyttar-7",
+      "arenor-3",
+      "skyttar-6",
+      "skyttar-11",
+      "skyttar-5",
+      "malfest-10"
+     ]
+    },
+    {
+     "id": "forsvunna-11",
+     "niva": 3,
+     "fraga": "Varför kallade Hulls fans sin gamla arena för Fer Ark?",
+     "svar": [
+      "Bara de bokstäverna lyste på skylten",
+      "Läktaren liknade Noaks ark",
+      "Planen svämmade över varje vinter"
+     ],
+     "fakta": "Arenan hette Boothferry Park. Resten av bokstäverna hade slocknat.",
+     "fordjupning": [
+      {
+       "fraga": "Vad hade Boothferry Park 1951–1989, som få andra arenor hade?",
+       "svar": [
+        "En egen järnvägsstation",
+        "En egen brandkår",
+        "En egen kyrka"
+       ],
+       "fakta": "Boothferry Halt användes bara på matchdagar."
+      },
+      {
+       "fraga": "Vad fick publiken på Boothferry Park se 1970, för första gången i engelsk proffsfotboll?",
+       "svar": [
+        "En straffläggning",
+        "Ett rött kort",
+        "En kvinnlig domare"
+       ],
+       "fakta": "Manchester United slog ut Hull ur Watney Cup. George Best tog den första straffen."
+      },
+      {
+       "fraga": "Vilken storstjärna blev först med att missa i en engelsk straffläggning?",
+       "svar": [
+        "Denis Law",
+        "Bobby Charlton",
+        "George Best"
+       ],
+       "fakta": "Hulls målvakt räddade men missade sedan sin egen straff, och Hull var utslaget."
+      }
+     ],
+     "mer": [
+      "europa-11",
+      "uppner-1",
+      "uppner-5",
+      "europa-2",
+      "arenor-1",
+      "klubbar-9"
+     ]
+    },
+    {
+     "id": "forsvunna-12",
+     "niva": 3,
+     "fraga": "Vilken konstnär målade folkströmmen på väg till en match på Boltons Burnden Park?",
+     "svar": [
+      "L.S. Lowry",
+      "David Hockney",
+      "William Turner"
+     ],
+     "fakta": "Tavlan heter Going to the Match och är från 1953.",
+     "fordjupning": [
+      {
+       "fraga": "Vad betalade spelarnas fackförbund för Lowrys Going to the Match 1999?",
+       "svar": [
+        "1,9 miljoner pund",
+        "0,5 miljoner pund",
+        "4,9 miljoner pund"
+       ],
+       "ordna": true,
+       "fakta": "2022 såldes den igen, för 7,8 miljoner."
+      },
+      {
+       "fraga": "Vad byggdes på en del av ståplatsläktaren på Burnden Park 1986?",
+       "svar": [
+        "En stormarknad",
+        "Ett hotell",
+        "En biograf"
+       ],
+       "fakta": "Klubben sålde marken för att få in pengar."
+      },
+      {
+       "fraga": "Hur många ligamål gjorde Bolton den sista säsongen på Burnden Park, 1996/97?",
+       "svar": [
+        "100",
+        "80",
+        "90"
+       ],
+       "ordna": true,
+       "fakta": "De vann andradivisionen med 98 poäng."
+      }
+     ],
+     "mer": [
+      "regler-11",
+      "arenor-11",
+      "forsvunna-7",
+      "uppner-5",
+      "svenskar-13",
+      "regler-10"
+     ]
+    },
+    {
+     "id": "forsvunna-13",
+     "niva": 3,
+     "fraga": "Newton Heath, senare Manchester United, slog Walsall med 14–0 på Bank Street 1895. Vad hände sedan?",
+     "svar": [
+      "Matchen fick spelas om",
+      "Walsall lämnade ligan",
+      "Domaren stängdes av"
+     ],
+     "fakta": "Walsall hade klagat på den usla planen redan före avspark. Omspelet slutade 9–0.",
+     "fordjupning": [
+      {
+       "fraga": "Vad hände med en av läktarna kort efter att Manchester United hade lämnat Bank Street 1910?",
+       "svar": [
+        "Den blåste omkull",
+        "Den brann ner",
+        "Den sjönk i leran"
+       ],
+       "fakta": "Taket landade på husen på andra sidan vägen."
+      },
+      {
+       "fraga": "Hur många ligatitlar vann Manchester United under åren på Bank Street, 1893–1910?",
+       "svar": [
+        "1",
+        "0",
+        "2"
+       ],
+       "ordna": true,
+       "fakta": "Den kom 1908 och var klubbens första. Året därpå vann laget också FA-cupen."
+      },
+      {
+       "fraga": "Vad ligger i dag där Bank Street låg?",
+       "svar": [
+        "En inomhusarena för BMX",
+        "Ett fängelse",
+        "En golfbana"
+       ],
+       "fakta": "Den hör till Storbritanniens nationella cykelcentrum."
+      }
+     ],
+     "mer": [
+      "malfest-10",
+      "malfest-1",
+      "malfest-4",
+      "malfest-11",
+      "managers-13",
+      "pionjar-8"
      ]
     }
    ]
@@ -6484,10 +7125,10 @@
      "mer": [
       "pl-3",
       "mastare-1",
+      "europa-3",
       "malfest-3",
-      "pionjar-8",
-      "mastare-11",
-      "mastare-3"
+      "europa-1",
+      "pionjar-8"
      ]
     },
     {
@@ -6536,9 +7177,9 @@
       "andra-4",
       "rekord-1",
       "mastare-3",
+      "europa-1",
       "pionjar-8",
-      "mastare-11",
-      "mastare-10"
+      "mastare-11"
      ]
     },
     {
@@ -6584,10 +7225,10 @@
      "mer": [
       "rekord-4",
       "mastare-7",
-      "svenskar-11",
+      "europa-9",
       "pionjar-11",
-      "skyttar-6",
-      "andra-12"
+      "svenskar-11",
+      "spelare-12"
      ]
     },
     {
@@ -6631,12 +7272,12 @@
       }
      ],
      "mer": [
+      "europa-1",
       "rekord-9",
+      "europa-2",
+      "europa-5",
       "mastare-1",
-      "pionjar-8",
-      "mastare-11",
-      "mastare-10",
-      "mastare-3"
+      "pionjar-8"
      ]
     },
     {
@@ -6680,8 +7321,8 @@
       }
      ],
      "mer": [
-      "rekord-2",
       "pl-11",
+      "rekord-2",
       "skyttar-12",
       "mastare-2",
       "svenskar-13",
@@ -6731,10 +7372,10 @@
      "mer": [
       "regler-3",
       "arenor-10",
-      "rekord-8",
       "uppner-8",
-      "uppner-3",
-      "malfest-9"
+      "europa-5",
+      "rekord-8",
+      "uppner-3"
      ]
     },
     {
@@ -6781,9 +7422,9 @@
       "regler-7",
       "pl-2",
       "uppner-3",
-      "spelare-2",
-      "mastare-7",
-      "managers-6"
+      "europa-7",
+      "europa-12",
+      "spelare-2"
      ]
     },
     {
@@ -6874,12 +7515,12 @@
       }
      ],
      "mer": [
-      "svenskar-2",
-      "svenskar-10",
-      "pionjar-11",
-      "andra-3",
-      "spelare-1",
-      "malfest-1"
+      "europa-13",
+      "europa-10",
+      "europa-3",
+      "europa-11",
+      "uppner-7",
+      "europa-2"
      ]
     },
     {
@@ -6923,12 +7564,12 @@
       }
      ],
      "mer": [
+      "europa-7",
+      "europa-5",
+      "europa-8",
+      "uppner-8",
       "andra-8",
-      "spelare-5",
-      "skyttar-6",
-      "malfest-10",
-      "malfest-2",
-      "regler-8"
+      "europa-11"
      ]
     },
     {
@@ -7020,11 +7661,11 @@
      ],
      "mer": [
       "pionjar-11",
+      "europa-9",
       "svenskar-11",
-      "svenskar-1",
-      "rekord-7",
-      "regler-9",
-      "andra-12"
+      "spelare-12",
+      "skyttar-6",
+      "europa-2"
      ]
     },
     {
@@ -7071,7 +7712,7 @@
       "pionjar-8",
       "svenskar-12",
       "regler-2",
-      "malfest-10",
+      "pionjar-5",
       "spelare-9",
       "pionjar-7"
      ]
@@ -7128,9 +7769,9 @@
       "svenskar-3",
       "andra-2",
       "uppner-6",
+      "forsvunna-11",
       "mastare-2",
-      "pl-9",
-      "uppner-11"
+      "pl-9"
      ]
     },
     {
@@ -7178,8 +7819,8 @@
       "andra-3",
       "pl-9",
       "pl-7",
-      "uppner-9",
-      "uppner-10"
+      "uppner-7",
+      "uppner-9"
      ]
     },
     {
@@ -7223,12 +7864,12 @@
       }
      ],
      "mer": [
-      "managers-7",
       "regler-8",
       "regler-9",
       "pl-12",
-      "managers-6",
-      "spelare-2"
+      "managers-7",
+      "europa-7",
+      "andra-3"
      ]
     },
     {
@@ -7278,7 +7919,7 @@
       "mastare-13",
       "andra-12",
       "svenskar-13",
-      "regler-10"
+      "forsvunna-12"
      ]
     },
     {
@@ -7324,10 +7965,10 @@
      "mer": [
       "uppner-9",
       "uppner-4",
-      "svenskar-13",
+      "europa-2",
+      "forsvunna-11",
       "svenskar-6",
-      "regler-10",
-      "arenor-4"
+      "svenskar-13"
      ]
     },
     {
@@ -7420,12 +8061,12 @@
       }
      ],
      "mer": [
+      "uppner-11",
       "svenskar-8",
       "rekord-11",
       "pl-2",
       "andra-3",
-      "pl-7",
-      "uppner-10"
+      "pl-7"
      ]
     },
     {
@@ -7470,11 +8111,11 @@
      ],
      "mer": [
       "spelare-5",
-      "managers-6",
+      "europa-5",
       "regler-3",
       "rekord-8",
-      "mastare-8",
-      "malfest-9"
+      "managers-10",
+      "mastare-8"
      ]
     },
     {
@@ -7517,12 +8158,12 @@
       }
      ],
      "mer": [
-      "uppner-5",
       "pl-9",
+      "uppner-5",
       "svenskar-6",
-      "arenor-4",
       "pionjar-7",
-      "andra-3"
+      "andra-3",
+      "pl-7"
      ]
     },
     {
@@ -7566,12 +8207,12 @@
       }
      ],
      "mer": [
-      "regler-2",
+      "forsvunna-7",
+      "europa-13",
       "svenskar-6",
-      "andra-3",
-      "pl-7",
-      "uppner-2",
-      "uppner-11"
+      "regler-2",
+      "europa-7",
+      "andra-3"
      ]
     },
     {
@@ -7616,11 +8257,11 @@
      ],
      "mer": [
       "pl-9",
+      "europa-12",
+      "uppner-7",
       "mastare-8",
-      "malfest-8",
       "regler-1",
-      "uppner-1",
-      "andra-3"
+      "malfest-8"
      ]
     },
     {
@@ -7670,8 +8311,8 @@
       "andra-4",
       "skyttar-7",
       "spelare-10",
-      "skyttar-11",
-      "skyttar-5"
+      "forsvunna-10",
+      "skyttar-11"
      ]
     },
     {
@@ -7726,6 +8367,641 @@
    ]
   },
   {
+   "id": "europa",
+   "namn": "Ute i Europa",
+   "text": "Europacupen, Uefacupen och de andra",
+   "fragor": [
+    {
+     "id": "europa-1",
+     "niva": 1,
+     "fraga": "Vilken engelsk klubb har vunnit Europacupen och Champions League flest gånger?",
+     "svar": [
+      "Liverpool",
+      "Manchester United",
+      "Chelsea"
+     ],
+     "fakta": "Sex gånger, senast 2019. Bara Real Madrid och Milan har fler titlar.",
+     "fordjupning": [
+      {
+       "fraga": "Hur många engelska klubbar har vunnit Europacupen eller Champions League?",
+       "svar": [
+        "6",
+        "4",
+        "8"
+       ],
+       "ordna": true,
+       "fakta": "Liverpool, Manchester United, Nottingham Forest, Chelsea, Aston Villa och Manchester City. Inget annat land har så många."
+      },
+      {
+       "fraga": "Vilken engelsk klubb förlorade Europacupfinalen 1975 mot Bayern München?",
+       "svar": [
+        "Leeds United",
+        "Derby County",
+        "Liverpool"
+       ],
+       "fakta": "Leeds fick ett mål bortdömt vid 0–0, och det blev bråk på läktarna."
+      },
+      {
+       "fraga": "Hur många år i rad gick Europacupen till en engelsk klubb, med start 1977?",
+       "svar": [
+        "6",
+        "4",
+        "5"
+       ],
+       "ordna": true,
+       "fakta": "Liverpool vann tre gånger, Nottingham Forest två och Aston Villa en."
+      }
+     ],
+     "mer": [
+      "managers-4",
+      "mastare-1",
+      "europa-2",
+      "mastare-11",
+      "managers-1",
+      "pionjar-8"
+     ]
+    },
+    {
+     "id": "europa-2",
+     "niva": 1,
+     "fraga": "Hur stod det i halvtid när Liverpool vann Champions League-finalen 2005?",
+     "svar": [
+      "0–3",
+      "0–2",
+      "1–3"
+     ],
+     "fakta": "Milan ledde. Liverpool gjorde tre mål på sex minuter i andra halvlek och vann på straffar.",
+     "fordjupning": [
+      {
+       "fraga": "Vem inledde Liverpools vändning mot Milan 2005?",
+       "svar": [
+        "Steven Gerrard",
+        "Xabi Alonso",
+        "Vladimír Šmicer"
+       ],
+       "fakta": "Gerrard nickade in 1–3. Šmicer och Xabi Alonso gjorde de andra två."
+      },
+      {
+       "fraga": "Vems straff räddade Jerzy Dudek när finalen 2005 avgjordes?",
+       "svar": [
+        "Andrij Sjevtjenkos",
+        "Kakás",
+        "Jon Dahl Tomassons"
+       ],
+       "fakta": "I förlängningen hade Dudek också gjort en dubbelräddning på Sjevtjenko från några meters håll."
+      },
+      {
+       "fraga": "Mot vilka förlorade Liverpool finalen två år senare, 2007?",
+       "svar": [
+        "Milan",
+        "Barcelona",
+        "Real Madrid"
+       ],
+       "fakta": "1–2 i Aten. Filippo Inzaghi gjorde båda Milans mål."
+      }
+     ],
+     "mer": [
+      "forsvunna-11",
+      "managers-4",
+      "europa-11",
+      "europa-1",
+      "uppner-5",
+      "europa-5"
+     ]
+    },
+    {
+     "id": "europa-3",
+     "niva": 1,
+     "fraga": "Vilka två gjorde Manchester Uniteds mål på stopptid i Champions League-finalen 1999?",
+     "svar": [
+      "Sheringham och Solskjær",
+      "Cole och Yorke",
+      "Beckham och Giggs"
+     ],
+     "fakta": "Bayern München hade lett sedan den sjätte minuten.",
+     "fordjupning": [
+      {
+       "fraga": "Vilken svensk startade för Manchester United i finalen 1999?",
+       "svar": [
+        "Jesper Blomqvist",
+        "Henrik Larsson",
+        "Roland Nilsson"
+       ],
+       "fakta": "Han fick chansen när Roy Keane och Paul Scholes var avstängda."
+      },
+      {
+       "fraga": "Mot vilka vände Manchester United 0–2 till 3–2 på bortaplan i semifinalen 1999?",
+       "svar": [
+        "Juventus",
+        "Inter",
+        "Real Madrid"
+       ],
+       "fakta": "Roy Keane nickade in reduceringen men fick också det gula kort som kostade honom finalen."
+      },
+      {
+       "fraga": "Vad vann Manchester United mer våren 1999?",
+       "svar": [
+        "Ligan och FA-cupen",
+        "Ligan och Ligacupen",
+        "FA-cupen och Ligacupen"
+       ],
+       "fakta": "Ingen engelsk klubb hade vunnit alla tre samma säsong förut. Manchester City gjorde om det 2023."
+      }
+     ],
+     "mer": [
+      "managers-1",
+      "europa-10",
+      "managers-9",
+      "svenskar-2",
+      "svenskar-10",
+      "pl-3"
+     ]
+    },
+    {
+     "id": "europa-4",
+     "niva": 1,
+     "fraga": "Vilka två engelska klubbar vann varsin europeisk cup våren 2026?",
+     "svar": [
+      "Aston Villa och Crystal Palace",
+      "Arsenal och Liverpool",
+      "Chelsea och Tottenham"
+     ],
+     "fakta": "Villa vann Europa League och Palace Conference League. Arsenal kunde ha gjort det till tre men förlorade Champions League-finalen på straffar.",
+     "fordjupning": [
+      {
+       "fraga": "Vad har klubbarna som Unai Emery har vunnit Europa League med gemensamt?",
+       "svar": [
+        "Villa i namnet",
+        "Röda tröjor",
+        "En arena vid havet"
+       ],
+       "fakta": "Sevilla, Villarreal och Aston Villa. Titeln 2026 var hans femte."
+      },
+      {
+       "fraga": "Vem gjorde Crystal Palaces segermål i Conference League-finalen 2026?",
+       "svar": [
+        "Jean-Philippe Mateta",
+        "Ismaïla Sarr",
+        "Adam Wharton"
+       ],
+       "fakta": "1–0 mot Rayo Vallecano. Det var klubbens första europeiska titel."
+      },
+      {
+       "fraga": "Vilken engelsk klubb vann Conference League 2023 med ett mål av Jarrod Bowen i slutminuten?",
+       "svar": [
+        "West Ham United",
+        "Newcastle United",
+        "Leicester City"
+       ],
+       "fakta": "2–1 mot Fiorentina i Prag. Det var klubbens första stora titel på 43 år."
+      }
+     ],
+     "mer": [
+      "mastare-2",
+      "svenskar-3",
+      "malfest-6",
+      "europa-6",
+      "uppner-1",
+      "andra-2"
+     ]
+    },
+    {
+     "id": "europa-5",
+     "niva": 2,
+     "fraga": "Vilka titelförsvarare åkte ut mot Nottingham Forest i första omgången av Europacupen 1978?",
+     "svar": [
+      "Liverpool",
+      "Ajax",
+      "Real Madrid"
+     ],
+     "fakta": "0–2 borta och 0–0 hemma. Forest vann sedan hela cupen på första försöket.",
+     "fordjupning": [
+      {
+       "fraga": "Mot vilka vann Nottingham Forest Europacupfinalen 1980?",
+       "svar": [
+        "Hamburger SV",
+        "Real Madrid",
+        "Ajax"
+       ],
+       "fakta": "1–0. Kevin Keegan spelade för Hamburg."
+      },
+      {
+       "fraga": "Vilket svenskt lag mötte Nottingham Forest i Europacupens första omgång 1979?",
+       "svar": [
+        "Öster",
+        "Halmstads BK",
+        "IFK Göteborg"
+       ],
+       "fakta": "Forest vann hemma med 2–0, men i Växjö blev det 1–1."
+      },
+      {
+       "fraga": "Mot vilka åkte titelförsvararna Nottingham Forest ut i första omgången 1980?",
+       "svar": [
+        "CSKA Sofia",
+        "Dynamo Kiev",
+        "Röda Stjärnan"
+       ],
+       "fakta": "Bulgarerna vann båda matcherna med 1–0."
+      }
+     ],
+     "mer": [
+      "uppner-8",
+      "rekord-8",
+      "managers-10",
+      "regler-3",
+      "managers-6",
+      "svenskar-1"
+     ]
+    },
+    {
+     "id": "europa-6",
+     "niva": 2,
+     "fraga": "Hur många A-lagsmatcher hade Aston Villas målvakt Nigel Spink gjort när han fick hoppa in i Europacupfinalen 1982?",
+     "svar": [
+      "1",
+      "6",
+      "12"
+     ],
+     "ordna": true,
+     "fakta": "Jimmy Rimmer skadade sig efter tio minuter. Spink höll nollan, och Villa slog Bayern München med 1–0.",
+     "fordjupning": [
+      {
+       "fraga": "Vem gjorde Aston Villas segermål i Europacupfinalen 1982?",
+       "svar": [
+        "Peter Withe",
+        "Gary Shaw",
+        "Tony Morley"
+       ],
+       "fakta": "Morley slog passet."
+      },
+      {
+       "fraga": "Vad hände med Europacupbucklan när två Villaspelare tog med den till puben 1982?",
+       "svar": [
+        "Den blev stulen",
+        "Den gick sönder",
+        "Den blev bortskänkt"
+       ],
+       "fakta": "Den lämnades in hos polisen i Sheffield, där nattskiftet passade på att spela en egen match om den."
+      },
+      {
+       "fraga": "Mot vilka vann Aston Villa den europeiska supercupen i januari 1983?",
+       "svar": [
+        "Barcelona",
+        "Real Madrid",
+        "Juventus"
+       ],
+       "fakta": "0–1 borta och 3–0 hemma."
+      }
+     ],
+     "mer": [
+      "spelare-9",
+      "europa-4",
+      "spelare-11",
+      "svenskar-12",
+      "managers-13",
+      "regler-2"
+     ]
+    },
+    {
+     "id": "europa-7",
+     "niva": 2,
+     "fraga": "Vilka två engelska lag möttes i den allra första Uefacupfinalen, 1972?",
+     "svar": [
+      "Tottenham och Wolverhampton",
+      "Arsenal och Leeds",
+      "Liverpool och Newcastle"
+     ],
+     "fakta": "Tottenham vann med 3–2 sammanlagt.",
+     "fordjupning": [
+      {
+       "fraga": "Vad hette Uefacupens föregångare?",
+       "svar": [
+        "Mässcupen",
+        "Handelscupen",
+        "Nationscupen"
+       ],
+       "fakta": "Från början fick bara städer med stora handelsmässor vara med."
+      },
+      {
+       "fraga": "Vilken engelsk klubb vann Mässcupen två gånger, 1968 och 1971?",
+       "svar": [
+        "Leeds United",
+        "Newcastle United",
+        "Arsenal"
+       ],
+       "fakta": "Newcastle vann 1969 och Arsenal 1970, så cupen gick till England fyra år i rad."
+      },
+      {
+       "fraga": "Vilken engelsk klubb spelade först av alla i en europeisk cup, i maj 1956?",
+       "svar": [
+        "Birmingham City",
+        "Manchester United",
+        "Wolverhampton"
+       ],
+       "fakta": "0–0 borta mot Inter i Mässcupen. Manchester United började i Europacupen fyra månader senare."
+      }
+     ],
+     "mer": [
+      "managers-10",
+      "europa-13",
+      "svenskar-9",
+      "uppner-10",
+      "regler-2",
+      "klubbar-6"
+     ]
+    },
+    {
+     "id": "europa-8",
+     "niva": 2,
+     "fraga": "Vilken engelsk klubb blev först med att vinna en europeisk cup, 1963?",
+     "svar": [
+      "Tottenham Hotspur",
+      "Manchester United",
+      "Liverpool"
+     ],
+     "fakta": "Tottenham vann Cupvinnarcupen med 5–1 mot Atlético Madrid.",
+     "fordjupning": [
+      {
+       "fraga": "På vilken svensk arena vann Chelsea Cupvinnarcupen 1998?",
+       "svar": [
+        "Råsunda",
+        "Ullevi",
+        "Malmö stadion"
+       ],
+       "fakta": "Gianfranco Zola avgjorde mot Stuttgart, strax efter att han hade bytts in."
+      },
+      {
+       "fraga": "Vem lobbade in segermålet mot Arsenal från nästan halva planen i Cupvinnarcupens final 1995?",
+       "svar": [
+        "Nayim",
+        "Gustavo Poyet",
+        "Juan Esnáider"
+       ],
+       "fakta": "Det gav Real Zaragoza titeln i förlängningens sista minut. Nayim hade tidigare spelat i Tottenham."
+      },
+      {
+       "fraga": "Hur stort vann Chelsea hemma mot Jeunesse Hautcharage från Luxemburg i Cupvinnarcupen 1971?",
+       "svar": [
+        "13–0",
+        "7–0",
+        "10–0"
+       ],
+       "fakta": "Bortamatchen hade slutat 8–0. 21–0 sammanlagt är delat rekord i de europeiska cuperna."
+      }
+     ],
+     "mer": [
+      "europa-9",
+      "skyttar-6",
+      "malfest-2",
+      "svenskar-13",
+      "svenskar-11",
+      "svenskar-5"
+     ]
+    },
+    {
+     "id": "europa-9",
+     "niva": 2,
+     "fraga": "Vilken klubb blev 2025 den första som har vunnit alla Uefas stora cuper?",
+     "svar": [
+      "Chelsea",
+      "Manchester United",
+      "Liverpool"
+     ],
+     "fakta": "Det var Conference League som fattades.",
+     "fordjupning": [
+      {
+       "fraga": "Vilket svenskt lag mötte Chelsea i semifinalen i Conference League 2025?",
+       "svar": [
+        "Djurgården",
+        "Häcken",
+        "Elfsborg"
+       ],
+       "fakta": "Chelsea vann med 4–1 i Stockholm och 1–0 i London."
+      },
+      {
+       "fraga": "Vem satte den avgörande straffen när Chelsea vann Champions League 2012?",
+       "svar": [
+        "Didier Drogba",
+        "Frank Lampard",
+        "Ashley Cole"
+       ],
+       "fakta": "Finalen spelades på motståndaren Bayern Münchens egen arena."
+      },
+      {
+       "fraga": "Mot vilka vann Chelsea finalen i klubb-VM 2025?",
+       "svar": [
+        "Paris Saint-Germain",
+        "Real Madrid",
+        "Fluminense"
+       ],
+       "fakta": "3–0 utanför New York. Cole Palmer gjorde två av målen."
+      }
+     ],
+     "mer": [
+      "europa-8",
+      "svenskar-11",
+      "europa-10",
+      "europa-5",
+      "europa-3",
+      "svenskar-2"
+     ]
+    },
+    {
+     "id": "europa-10",
+     "niva": 2,
+     "fraga": "Vilket svenskt lag slog ut Blackburn ur Uefacupen 1994, säsongen då Blackburn blev engelska mästare?",
+     "svar": [
+      "Trelleborgs FF",
+      "Malmö FF",
+      "Halmstads BK"
+     ],
+     "fakta": "1–0 borta och 2–2 hemma.",
+     "fordjupning": [
+      {
+       "fraga": "Vilket svenskt lag slog Manchester United med 3–1 i Champions League hösten 1994?",
+       "svar": [
+        "IFK Göteborg",
+        "AIK",
+        "Malmö FF"
+       ],
+       "fakta": "Göteborg vann gruppen före Barcelona. United blev trea och åkte ut."
+      },
+      {
+       "fraga": "Vilket svenskt lag vann borta mot Arsenal i Europa League 2018?",
+       "svar": [
+        "Östersunds FK",
+        "Malmö FF",
+        "AIK"
+       ],
+       "fakta": "2–1 på Emirates. Arsenal gick ändå vidare efter 3–0 i den första matchen."
+      },
+      {
+       "fraga": "Vilket engelskt lag åkte ut mot Norrköping i Uefacupen 1982?",
+       "svar": [
+        "Southampton",
+        "Arsenal",
+        "Ipswich Town"
+       ],
+       "fakta": "2–2 i England och 0–0 i Norrköping. Bortamålen avgjorde."
+      }
+     ],
+     "mer": [
+      "svenskar-2",
+      "svenskar-10",
+      "managers-9",
+      "europa-3",
+      "pl-6",
+      "skyttar-1"
+     ]
+    },
+    {
+     "id": "europa-11",
+     "niva": 2,
+     "fraga": "Vad hände med John Terrys straff i Champions League-finalen 2008?",
+     "svar": [
+      "Han halkade och träffade stolpen",
+      "Han sköt högt över målet",
+      "Målvakten räddade den"
+     ],
+     "fakta": "Ett mål hade gett Chelsea titeln. I stället vann Manchester United med 6–5 på straffar.",
+     "fordjupning": [
+      {
+       "fraga": "Hur många av de fyra finallagen i Champions League och Europa League 2019 var engelska?",
+       "svar": [
+        "4",
+        "2",
+        "3"
+       ],
+       "ordna": true,
+       "fakta": "Liverpool slog Tottenham och Chelsea slog Arsenal."
+      },
+      {
+       "fraga": "Vem gjorde målet när Chelsea slog Manchester City i Champions League-finalen 2021?",
+       "svar": [
+        "Kai Havertz",
+        "Timo Werner",
+        "Mason Mount"
+       ],
+       "fakta": "City fick vänta två år till på sin första titel."
+      },
+      {
+       "fraga": "Tottenham och Manchester United möttes i Europa League-finalen 2025. Var slutade de i ligan?",
+       "svar": [
+        "17:e och 15:e",
+        "5:a och 7:a",
+        "9:a och 11:a"
+       ],
+       "fakta": "Tottenham vann finalen med 1–0 och fick därmed spela i Champions League."
+      }
+     ],
+     "mer": [
+      "forsvunna-11",
+      "skyttar-6",
+      "europa-8",
+      "europa-2",
+      "managers-10",
+      "managers-9"
+     ]
+    },
+    {
+     "id": "europa-12",
+     "niva": 3,
+     "fraga": "Vilken engelsk klubb vände 0–3 till 4–3 sammanlagt i både kvartsfinalen och semifinalen av Uefacupen 2006?",
+     "svar": [
+      "Middlesbrough",
+      "Bolton Wanderers",
+      "Blackburn Rovers"
+     ],
+     "fakta": "Massimo Maccarone gjorde det avgörande målet båda gångerna. Finalen mot Sevilla förlorades med 0–4.",
+     "fordjupning": [
+      {
+       "fraga": "Vilken italiensk storklubb åkte ut mot Fulham 2010, trots 3–1 i den första matchen?",
+       "svar": [
+        "Juventus",
+        "Milan",
+        "Roma"
+       ],
+       "fakta": "Fulham vann returen med 4–1 och gick hela vägen till final i Europa League."
+      },
+      {
+       "fraga": "Vilken engelsk klubb vann Uefacupen 1981 med Bobby Robson som manager?",
+       "svar": [
+        "Ipswich Town",
+        "West Bromwich Albion",
+        "Southampton"
+       ],
+       "fakta": "John Wark gjorde 14 mål i turneringen."
+      },
+      {
+       "fraga": "Varför fick Leeds spela en tredje match mot Stuttgart i Europacupen 1992?",
+       "svar": [
+        "Stuttgart hade använt för många utlänningar",
+        "Strålkastarna hade slocknat",
+        "Domaren hade räknat fel på målen"
+       ],
+       "fakta": "Den spelades i Barcelona inför 7 400 åskådare. Carl Shutt bytte av Eric Cantona och avgjorde."
+      }
+     ],
+     "mer": [
+      "malfest-8",
+      "uppner-11",
+      "europa-7",
+      "mastare-8",
+      "forsvunna-8",
+      "managers-7"
+     ]
+    },
+    {
+     "id": "europa-13",
+     "niva": 3,
+     "fraga": "Vilken match på Molineux 1954 gav en fransk sporttidning idén till Europacupen?",
+     "svar": [
+      "Wolverhampton–Honvéd",
+      "Wolverhampton–Real Madrid",
+      "Wolverhampton–Rapid Wien"
+     ],
+     "fakta": "Wolverhampton vann med 3–2 och kallades världsmästare i engelska tidningar. L’Équipe tyckte att saken borde avgöras i en turnering.",
+     "fordjupning": [
+      {
+       "fraga": "Vad lät Wolverhamptons manager Stan Cullis göra med planen för att stoppa Honvéd?",
+       "svar": [
+        "Vattna den tills den blev lera",
+        "Klippa gräset extra kort",
+        "Göra den tio meter smalare"
+       ],
+       "fakta": "En av pojkarna som vattnade var Ron Atkinson, senare manager för Manchester United."
+      },
+      {
+       "fraga": "Varför var de engelska mästarna Chelsea inte med i den första Europacupen 1955?",
+       "svar": [
+        "Ligan sa nej",
+        "De hade inte råd att resa",
+        "De missade anmälan"
+       ],
+       "fakta": "Året därpå struntade Manchester United i ligans motstånd och åkte."
+      },
+      {
+       "fraga": "Hur slutade Manchester Uniteds första hemmamatch i Europacupen, mot Anderlecht 1956?",
+       "svar": [
+        "10–0",
+        "4–0",
+        "7–0"
+       ],
+       "fakta": "Det är fortfarande klubbens största tävlingsseger under namnet Manchester United."
+      }
+     ],
+     "mer": [
+      "managers-9",
+      "europa-7",
+      "regler-2",
+      "uppner-10",
+      "svenskar-6",
+      "europa-10"
+     ]
+    }
+   ]
+  },
+  {
    "id": "svenskar",
    "namn": "Svenskarna",
    "text": "Från Hasse Jeppson till Gyökeres",
@@ -7774,11 +9050,11 @@
      ],
      "mer": [
       "regler-4",
-      "svenskar-7",
-      "skyttar-1",
       "regler-3",
-      "managers-12",
-      "managers-4"
+      "skyttar-1",
+      "europa-5",
+      "svenskar-7",
+      "managers-12"
      ]
     },
     {
@@ -7824,10 +9100,10 @@
      ],
      "mer": [
       "svenskar-10",
-      "managers-9",
-      "spelare-1",
-      "malfest-1",
-      "svenskar-12",
+      "europa-10",
+      "europa-3",
+      "forsvunna-5",
+      "europa-9",
       "arenor-7"
      ]
     },
@@ -7875,8 +9151,8 @@
       "mastare-2",
       "uppner-1",
       "andra-2",
+      "europa-4",
       "arenor-7",
-      "svenskar-5",
       "svenskar-13"
      ]
     },
@@ -7924,9 +9200,9 @@
       "uppner-12",
       "andra-4",
       "klubbar-7",
-      "skyttar-11",
-      "skyttar-5",
-      "malfest-10"
+      "forsvunna-5",
+      "forsvunna-10",
+      "skyttar-11"
      ]
     },
     {
@@ -7973,8 +9249,8 @@
       "arenor-7",
       "svenskar-13",
       "pionjar-2",
-      "svenskar-7",
-      "svenskar-3"
+      "andra-11",
+      "svenskar-7"
      ]
     },
     {
@@ -8020,8 +9296,8 @@
       "regler-11",
       "uppner-10",
       "regler-2",
+      "europa-13",
       "uppner-9",
-      "arenor-4",
       "pionjar-7"
      ]
     },
@@ -8068,9 +9344,9 @@
       "svenskar-8",
       "mastare-5",
       "svenskar-1",
-      "svenskar-5",
+      "europa-5",
       "arenor-7",
-      "svenskar-3"
+      "svenskar-5"
      ]
     },
     {
@@ -8162,11 +9438,11 @@
      ],
      "mer": [
       "svenskar-10",
-      "klubbar-6",
       "spelare-5",
+      "klubbar-6",
       "spelare-2",
-      "svenskar-12",
-      "svenskar-2"
+      "europa-7",
+      "europa-9"
      ]
     },
     {
@@ -8212,10 +9488,10 @@
      "mer": [
       "svenskar-9",
       "svenskar-2",
-      "managers-9",
-      "malfest-1",
-      "svenskar-12",
-      "spelare-4"
+      "forsvunna-5",
+      "europa-10",
+      "europa-3",
+      "europa-9"
      ]
     },
     {
@@ -8259,12 +9535,12 @@
       }
      ],
      "mer": [
+      "forsvunna-6",
+      "europa-9",
+      "europa-8",
       "managers-12",
       "managers-3",
-      "andra-12",
-      "spelare-13",
-      "spelare-12",
-      "skyttar-6"
+      "spelare-12"
      ]
     },
     {
@@ -8308,12 +9584,12 @@
       }
      ],
      "mer": [
-      "spelare-9",
       "managers-13",
       "pionjar-5",
-      "malfest-6",
-      "regler-2",
-      "klubbar-12"
+      "europa-6",
+      "pionjar-8",
+      "spelare-9",
+      "rekord-10"
      ]
     },
     {
@@ -8356,12 +9632,12 @@
       }
      ],
      "mer": [
-      "svenskar-5",
       "arenor-7",
+      "svenskar-5",
       "regler-10",
-      "svenskar-3",
-      "uppner-5",
-      "arenor-11"
+      "forsvunna-12",
+      "svenskar-7",
+      "uppner-5"
      ]
     }
    ]
@@ -8414,11 +9690,11 @@
      ],
      "mer": [
       "mastare-8",
-      "uppner-11",
       "pionjar-6",
       "pl-6",
-      "regler-5",
-      "skyttar-13"
+      "rekord-5",
+      "skyttar-13",
+      "regler-5"
      ]
     },
     {
@@ -8463,11 +9739,11 @@
       }
      ],
      "mer": [
-      "uppner-10",
       "svenskar-6",
+      "uppner-10",
+      "europa-13",
       "svenskar-12",
-      "spelare-9",
-      "malfest-6",
+      "europa-7",
       "managers-13"
      ]
     },
@@ -8512,9 +9788,9 @@
      ],
      "mer": [
       "managers-6",
-      "uppner-8",
       "rekord-8",
-      "malfest-9",
+      "europa-5",
+      "uppner-8",
       "svenskar-1",
       "regler-4"
      ]
@@ -8563,8 +9839,8 @@
       "svenskar-1",
       "regler-3",
       "skyttar-2",
-      "malfest-1",
       "skyttar-8",
+      "malfest-1",
       "rekord-6"
      ]
     },
@@ -8610,12 +9886,12 @@
       }
      ],
      "mer": [
-      "andra-7",
       "regler-1",
+      "andra-7",
       "arenor-13",
       "malfest-8",
-      "klubbar-3",
-      "regler-12"
+      "europa-12",
+      "klubbar-3"
      ]
     },
     {
@@ -8660,8 +9936,8 @@
       }
      ],
      "mer": [
-      "klubbar-7",
       "pl-1",
+      "klubbar-7",
       "svenskar-8",
       "pl-2"
      ]
@@ -8709,8 +9985,8 @@
      "mer": [
       "managers-7",
       "arenor-9",
-      "spelare-11",
       "spelare-13",
+      "spelare-11",
       "spelare-9",
       "regler-10"
      ]
@@ -8757,10 +10033,10 @@
      "mer": [
       "pl-12",
       "uppner-3",
+      "forsvunna-6",
       "andra-6",
       "pl-13",
-      "managers-10",
-      "malfest-10"
+      "spelare-10"
      ]
     },
     {
@@ -8811,8 +10087,8 @@
       "uppner-3",
       "pl-12",
       "regler-8",
-      "svenskar-11",
-      "managers-12"
+      "managers-12",
+      "managers-3"
      ]
     },
     {
@@ -8860,9 +10136,9 @@
       "malfest-7",
       "arenor-9",
       "svenskar-13",
+      "forsvunna-12",
       "uppner-5",
-      "arenor-11",
-      "uppner-4"
+      "regler-12"
      ]
     },
     {
@@ -8906,8 +10182,9 @@
       }
      ],
      "mer": [
-      "spelare-6",
+      "forsvunna-12",
       "svenskar-6",
+      "spelare-6",
       "regler-13"
      ]
     },
@@ -8958,8 +10235,8 @@
       "spelare-10",
       "arenor-9",
       "andra-7",
-      "arenor-13",
-      "klubbar-3"
+      "regler-10",
+      "regler-7"
      ]
     },
     {
@@ -9005,6 +10282,7 @@
       }
      ],
      "mer": [
+      "forsvunna-2",
       "pl-10",
       "spelare-6",
       "malfest-8",

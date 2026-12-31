@@ -4,8 +4,8 @@ Frågesport om de två högsta divisionerna i engelsk fotboll, från 1888 till i
 
 **Appen:** https://straffspark.github.io/engelska-ligan/
 
-- **182 frågor i 14 teman**, med tre alternativ till varje: 1, X och 2.
-- **Fördjupning:** varje fråga har tre följdfrågor (546 till). Därefter föreslår ”Gräv vidare” tre närliggande frågor.
+- **208 frågor i 16 teman**, med tre alternativ till varje: 1, X och 2.
+- **Fördjupning:** varje fråga har tre följdfrågor (624 till). Därefter föreslår ”Gräv vidare” tre närliggande frågor.
 - **Blandad kupong:** 13 frågor ur olika teman. Frågor du inte har sett kommer först.
 - **Dina missar** samlas så att du kan öva på dem.
 - **Resultaten** sparas bara i din webbläsare.
@@ -37,9 +37,9 @@ Alla frågor ligger i `fragor.json`. Så här ser en ut:
 
 Uppgifterna gäller till och med säsongen 2025/26 om inget annat står i frågan.
 
-- 377 av de 728 svaren är uträknade ur matchresultaten 1888–2026, från [engsoccerdata](https://github.com/jalapic/engsoccerdata) och [openfootball](https://github.com/openfootball/england).
-- 142 är kontrollerade mot Wikipedia, Premier Leagues webbplats och svenska och engelska medier.
-- 209 är allmänt kända fakta som inte har slagits upp ett och ett.
+- 408 av de 832 svaren är uträknade ur matchresultat i ligan 1888–2026 och i Europa 1955–2026, från [engsoccerdata](https://github.com/jalapic/engsoccerdata), [openfootball](https://github.com/openfootball/england) och [football-data](https://github.com/schochastics/football-data).
+- 198 är kontrollerade mot Wikipedia, Premier Leagues webbplats och svenska och engelska medier.
+- 226 är allmänt kända fakta som inte har slagits upp ett och ett.
 
 ## Typsnitt
 

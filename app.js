@@ -309,14 +309,15 @@ function facit() {
 function om() {
   app.innerHTML = `<div class="topp pa-grund"><a href="#/">${tillbakaPil}Kuponger</a></div>
   <article class="ark om"><h1 tabindex="-1" data-fokus>Om appen</h1>
-    <p>Frågorna handlar om högsta och näst högsta divisionen i England: Football League från 1888, andradivisionen från 1892, Premier League från 1992 och Championship från 2004. ”Högsta divisionen” betyder alltså First Division fram till 1992 och Premier League därefter.</p>
+    <p>Frågorna handlar om högsta och näst högsta divisionen i England: Football League från 1888, andradivisionen från 1892, Premier League från 1992 och Championship från 2004. ”Högsta divisionen” betyder alltså First Division fram till 1992 och Premier League därefter. Ett tema följer de engelska lagen ut i Europa.</p>
     <h2>Så gick frågorna till</h2>
-    <p>377 av de 728 svaren är uträknade ur resultaten från drygt 108\u00a0000 ligamatcher. 142 är kontrollerade mot Wikipedia, Premier Leagues webbplats och svenska och engelska medier. De sista 209 är allmänt kända fakta som inte har slagits upp ett och ett.</p>
+    <p>408 av de 832 svaren är uträknade ur resultaten från drygt 108\u00a0000 ligamatcher och 2\u00a0900 matcher i Europa. 198 är kontrollerade mot Wikipedia, Premier Leagues webbplats och svenska och engelska medier. De sista 226 är allmänt kända fakta som inte har slagits upp ett och ett.</p>
     <p>Uppgifterna gäller till och med säsongen 2025/26 om inget annat står i frågan.</p>
     <h2>Källor</h2>
-    <p>Matchresultat: <a href="https://github.com/jalapic/engsoccerdata">engsoccerdata</a> av James P. Curley och <a href="https://github.com/openfootball/england">openfootball</a>.</p>
+    <p>Matchresultat: <a href="https://github.com/jalapic/engsoccerdata">engsoccerdata</a> av James P. Curley, <a href="https://github.com/openfootball/england">openfootball</a> och <a href="https://github.com/schochastics/football-data">football-data</a> av David Schoch.</p>
     <p>Rekord och spelarstatistik: Wikipedias sidor om <a href="https://en.wikipedia.org/wiki/Premier_League_records_and_statistics">Premier Leagues rekord</a>, <a href="https://en.wikipedia.org/wiki/List_of_English_football_first_tier_top_scorers">skyttekungar</a>, <a href="https://en.wikipedia.org/wiki/Football_records_and_statistics_in_England">engelska rekord</a>, <a href="https://en.wikipedia.org/wiki/List_of_English_football_championship-winning_managers">managers</a> och <a href="https://en.wikipedia.org/wiki/EFL_Championship">Championship</a>.</p>
     <p>Arenor: Wikipedias sidor om <a href="https://en.wikipedia.org/wiki/List_of_Premier_League_stadiums">Premier Leagues arenor</a> och om varje arena för sig.</p>
+    <p>Europa: Wikipedias sida om <a href="https://en.wikipedia.org/wiki/English_football_clubs_in_international_competitions">engelska klubbar i internationella cuper</a>.</p>
     <h2>Dina resultat</h2>
     <p>De sparas bara i den här webbläsaren. Appen fungerar utan uppkoppling när den har öppnats en gång, och går att lägga på hemskärmen.</p>
     <button class="knapp" data-gor="nollstall">Nollställ mina resultat</button>
